@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "generated_at": "2026-12-01T02:16:26+00:00",
+ "generated_at": "2026-12-01T07:08:06+00:00",
  "run_label": "pre-open",
- "composite": 47.5,
- "base_composite": 47.5,
+ "composite": 43.3,
+ "base_composite": 43.3,
  "tier": "AMBER",
  "regime": "credit-led",
  "posture": "spread-or-collar",
@@ -12,8 +12,8 @@
  "price_level": 2,
  "override": null,
  "reasons": [
-  "Red: Weakest-borrower risk premium, AI stocks vs their recent highs, Most fragile AI companies, Breadth of the market",
-  "Amber: Junk bonds vs government bonds, Cash squeeze severity, Fear now vs fear later",
+  "Red: Weakest-borrower risk premium, AI stocks vs their recent highs, Breadth of the market",
+  "Amber: Junk bonds vs government bonds, Cash squeeze severity, Fear now vs fear later, Most fragile AI companies",
   "Regime: credit-led \u2014 lenders are worried too, not just stock investors \u2014 the more serious kind",
   "Protection posture: Protection is dear \u2014 spreads or collars rather than outright \u2014 credit-led stress with protection is expensive \u2014 structures that sell the rich vol recover part of the cost. (Your own rules, applied mechanically \u2014 not advice.)",
   "Cost of protection (not part of the score): Cost of crash insurance \u2014 expensive, Cost of insurance overall \u2014 expensive",
@@ -149,7 +149,7 @@
    "delta": "-0.19, 1wk",
    "detail": "Investors normally expect more turbulence three months out than today, which keeps this below 1.00. Above 1.00 the market is pricing the trouble as happening now \u2014 a confirmation that something is already underway, worth days of warning at most rather than weeks.",
    "asof": "2026-11-30",
-   "value": 0.9703932427959636,
+   "value": 0.97039328325232,
    "subscores": {}
   },
   {
@@ -162,7 +162,7 @@
    "delta": "VVIX 101 \u00b7 +10, 1wk",
    "detail": "How pricey insurance against a big fall is compared with ordinary options: 148, where 145 or more counts as expensive. VVIX 101 measures how pricey it is for that insurance to pay off explosively rather than merely well (expensive above 110). Protection is pricey \u2014 you would be paying up for exactly the outcome you want to insure against. This can read expensive in a perfectly calm market: it is about the price of insurance, not the odds of a crash, which is why it is not part of the score.",
    "asof": "2026-11-30",
-   "value": 148.4600067138672,
+   "value": 148.46,
    "subscores": {
     "skew": 2,
     "vvix": 1,
@@ -195,7 +195,7 @@
    "status": -1,
    "display": "n/a",
    "delta": "",
-   "detail": "data unavailable: snapshot is 270h old",
+   "detail": "data unavailable: snapshot is 274h old",
    "asof": "",
    "value": null,
    "subscores": {}
@@ -206,14 +206,14 @@
    "group": "AI sector",
    "weight": 0.12,
    "status": 2,
-   "display": "-25.0% off high",
-   "delta": "-8.0%, 2wk",
-   "detail": "An equal-weight basket of 14 AI-exposed companies, currently 25.0% below its three-month high, having moved -8.0% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
+   "display": "-24.7% off high",
+   "delta": "-7.6%, 2wk",
+   "detail": "An equal-weight basket of 14 AI-exposed companies, currently 24.7% below its three-month high, having moved -7.6% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
    "asof": "2026-11-30",
-   "value": -0.25034752405386496,
+   "value": -0.24701434188047044,
    "subscores": {
-    "drawdown": -0.25034752405386496,
-    "mom10": -0.0798213726202035
+    "drawdown": -0.24701434188047044,
+    "mom10": -0.07572997948066951
    }
   },
   {
@@ -221,9 +221,9 @@
    "label": "Most fragile AI companies",
    "group": "AI sector",
    "weight": 0.1,
-   "status": 2,
-   "display": "CoreWeave -22% \u00b7 Oracle -12%, 2wk",
-   "delta": "swings \u00d71.9 / \u00d71.6 vs normal",
+   "status": 1,
+   "display": "CoreWeave -10% \u00b7 Oracle -12%, 2wk",
+   "delta": "swings \u00d71.8 / \u00d71.6 vs normal",
    "detail": "CoreWeave and Oracle stand for the debt-funded end of the AI buildout. What their own lenders charge them is not published for free, so we watch for sharp share-price falls, or a sudden jump in how much the shares swing day to day, as the stand-in.",
    "asof": "2026-11-30",
    "value": null,
@@ -777,7 +777,7 @@
  },
  "data_issues": [
   "QQQ option chain: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/QQQ.json",
-  "Cost of Nasdaq crash insurance: snapshot is 270h old"
+  "Cost of Nasdaq crash insurance: snapshot is 274h old"
  ],
  "disclaimer": "Not financial advice. No indicator reliably times crashes; this composite raises the odds of a short heads-up, nothing more."
 }
