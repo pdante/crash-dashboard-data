@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-02T10:56:42+00:00",
+ "generated_at": "2026-12-02T13:59:01+00:00",
  "run_label": "pre-open",
  "composite": 35.0,
  "base_composite": 35.0,
@@ -102,11 +102,11 @@
    "group": "Credit & funding",
    "weight": 0.08,
    "status": 1,
-   "display": "+9bp",
+   "display": "+11bp",
    "delta": "3-day avg",
-   "detail": "What banks pay to borrow cash overnight, against what the Fed pays them to leave it parked. Normally near zero or a little below; currently +9 basis points (a basis point is one hundredth of a percentage point). Staying above +8 means cash is getting scarce in the banking system.",
-   "asof": "2026-11-30",
-   "value": 8.66666666666669,
+   "detail": "What banks pay to borrow cash overnight, against what the Fed pays them to leave it parked. Normally near zero or a little below; currently +11 basis points (a basis point is one hundredth of a percentage point). Staying above +8 means cash is getting scarce in the banking system.",
+   "asof": "2026-12-01",
+   "value": 11.000000000000002,
    "subscores": {}
   },
   {
@@ -118,7 +118,7 @@
    "display": "16bp spread",
    "delta": "Fed window $22.8bn",
    "detail": "Two checks that tell a real cash shortage from the routine month-end and quarter-end noise. First, the gap between what the most desperate borrowers pay and what a typical one pays: 16 basis points, where 30 or more is unusual. Second, the Fed's standing emergency lending window \u2014 banks borrowed $22.8 billion on the busiest of the last three days, where $5 billion or more is worth noticing. Ordinary calendar spikes show neither, which is why both have to agree before this counts as stress.",
-   "asof": "2026-11-30",
+   "asof": "2026-12-01",
    "value": 15.99999999999997,
    "subscores": {
     "tail": 0,
@@ -132,11 +132,11 @@
    "group": "Credit & funding",
    "weight": 0.04,
    "status": 0,
-   "display": "-0.44",
-   "delta": "+0.02, 1mo",
+   "display": "-0.41",
+   "delta": "+0.05, 1mo",
    "detail": "A weekly summary from the Chicago Fed of how easy it is to borrow across the whole economy. Above zero means tighter than the historical average. It moves slowly, so it carries little weight here.",
-   "asof": "2026-11-20",
-   "value": -0.444,
+   "asof": "2026-11-27",
+   "value": -0.407,
    "subscores": {}
   },
   {
@@ -195,7 +195,7 @@
    "status": -1,
    "display": "n/a",
    "delta": "",
-   "detail": "data unavailable: snapshot is 302h old",
+   "detail": "data unavailable: snapshot is 305h old",
    "asof": "",
    "value": null,
    "subscores": {}
@@ -210,9 +210,9 @@
    "delta": "+0.9%, 2wk",
    "detail": "An equal-weight basket of 14 AI-exposed companies, currently 21.8% below its three-month high, having moved +0.9% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
    "asof": "2026-12-01",
-   "value": -0.21797929866731858,
+   "value": -0.2179792986673187,
    "subscores": {
-    "drawdown": -0.21797929866731858,
+    "drawdown": -0.2179792986673187,
     "mom10": 0.009060389467247187
    }
   },
@@ -802,7 +802,7 @@
  },
  "data_issues": [
   "QQQ option chain: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/QQQ.json",
-  "Cost of Nasdaq crash insurance: snapshot is 302h old"
+  "Cost of Nasdaq crash insurance: snapshot is 305h old"
  ],
  "disclaimer": "Not financial advice. No indicator reliably times crashes; this composite raises the odds of a short heads-up, nothing more."
 }
