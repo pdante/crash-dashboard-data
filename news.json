@@ -1,4 +1,29 @@
 {
-  "scanned_at": "2026-12-01T12:00:00Z",
-  "items": []
+  "scanned_at": "2026-12-02T12:00:00Z",
+  "items": [
+    {
+      "headline": "CoreWeave CDS reaches ~1,314bp and Oracle ~356bp as AI debt costs hit records",
+      "source": "TheStreet",
+      "url": "https://www.thestreet.com/investing/stocks/coreweave-meta-loan-ai-debt-risk",
+      "date": "2026-12-01",
+      "severity": "medium",
+      "note": "Record five-year CDS levels on the two most exposed AI-infrastructure borrowers show credit markets pricing materially higher default risk."
+    },
+    {
+      "headline": "CoreWeave marketing $4.3B Meta-backed loan amid investor wariness on AI debt",
+      "source": "TheStreet",
+      "url": "https://www.thestreet.com/investing/stocks/coreweave-meta-loan-ai-debt-risk",
+      "date": "2026-12-01",
+      "severity": "low",
+      "note": "Financing is getting done only with a hyperscaler-backed structure, signalling the junk-rated parent's limited market access."
+    },
+    {
+      "headline": "Nebius moves to $3.5B 364-day credit facility as lending tightens",
+      "source": "TheStreet (Reuters)",
+      "url": "https://www.thestreet.com/investing/stocks/coreweave-meta-loan-ai-debt-risk",
+      "date": "2026-12-01",
+      "severity": "low",
+      "note": "A short-tenor facility points to refinancing pressure and tighter lender appetite for neocloud borrowers."
+    }
+  ]
 }

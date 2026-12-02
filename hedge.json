@@ -505,7 +505,7 @@
  "source": "CBOE delayed quotes",
  "fit_context": {
   "posture": "spread-or-collar",
-  "regime": "credit-led",
+  "regime": "funding",
   "price_level": 2,
   "tier": "AMBER"
  }
