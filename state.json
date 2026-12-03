@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-03T15:04:55+00:00",
+ "generated_at": "2026-12-03T18:19:49+00:00",
  "run_label": "mid-day",
  "composite": 30.8,
  "base_composite": 30.8,
@@ -30,11 +30,11 @@
    "group": "Credit & funding",
    "weight": 0.16,
    "status": 0,
-   "display": "3.51%",
-   "delta": "-0.21 pts, 1wk",
-   "detail": "The extra yield lenders demand to lend to risky companies rather than to the government: 3.51%, -0.21 points over the past week. Lenders are getting nervous above 4.5%, or on a jump of more than 0.30 points in a week. A fast jump is the earliest reliable warning signal here.",
-   "asof": "2026-12-01",
-   "value": 3.51,
+   "display": "3.48%",
+   "delta": "-0.29 pts, 1wk",
+   "detail": "The extra yield lenders demand to lend to risky companies rather than to the government: 3.48%, -0.29 points over the past week. Lenders are getting nervous above 4.5%, or on a jump of more than 0.30 points in a week. A fast jump is the earliest reliable warning signal here.",
+   "asof": "2026-12-02",
+   "value": 3.48,
    "subscores": {
     "level": 0,
     "chg5": 0
@@ -46,15 +46,15 @@
    "group": "Credit & funding",
    "weight": 0.08,
    "status": 0,
-   "display": "0.95%",
-   "delta": "-0.03 pts, 1wk",
-   "detail": "The same measure for financially solid companies: 0.95%. It barely budges in normal times, so any real move means the worry has spread beyond the risky end of the market. Nervous above 1.3%. Both ends calm (risky borrowing costs 3.7\u00d7 the solid kind, which is normal).",
-   "asof": "2026-12-01",
-   "value": 0.95,
+   "display": "0.94%",
+   "delta": "-0.05 pts, 1wk",
+   "detail": "The same measure for financially solid companies: 0.94%. It barely budges in normal times, so any real move means the worry has spread beyond the risky end of the market. Nervous above 1.3%. Both ends calm (risky borrowing costs 3.7\u00d7 the solid kind, which is normal).",
+   "asof": "2026-12-02",
+   "value": 0.94,
    "subscores": {
     "level": 0,
     "chg5": 0,
-    "hy_ig_ratio": 3.694736842105263
+    "hy_ig_ratio": 3.7021276595744683
    }
   },
   {
@@ -63,11 +63,11 @@
    "group": "Credit & funding",
    "weight": 0.1,
    "status": 2,
-   "display": "13.53%",
-   "delta": "-0.52 pts, 1wk",
-   "detail": "The same measure for the shakiest borrowers of all: 13.53%. This is the closest free stand-in for the debt-funded AI buildout, and trouble usually shows up here before anywhere else. Nervous above 10.0%.",
-   "asof": "2026-12-01",
-   "value": 13.53,
+   "display": "13.46%",
+   "delta": "-0.71 pts, 1wk",
+   "detail": "The same measure for the shakiest borrowers of all: 13.46%. This is the closest free stand-in for the debt-funded AI buildout, and trouble usually shows up here before anywhere else. Nervous above 10.0%.",
+   "asof": "2026-12-02",
+   "value": 13.46,
    "subscores": {}
   },
   {
@@ -76,11 +76,11 @@
    "group": "Credit & funding",
    "weight": 0.12,
    "status": 0,
-   "display": "-0.3%, 2wk",
-   "delta": "+1.4%, 1wk",
+   "display": "-0.2%, 2wk",
+   "delta": "+1.5%, 1wk",
    "detail": "Are investors dumping risky bonds and buying safe government ones? This is priced continuously through the trading day, so it moves before the official spread figures, which arrive a day late. A fall of 1.5% or more over two weeks is the warning.",
    "asof": "2026-12-03",
-   "value": -0.0032162291243875707,
+   "value": -0.001672971011869917,
    "subscores": {}
   },
   {
@@ -89,11 +89,11 @@
    "group": "Credit & funding",
    "weight": 0.06,
    "status": 0,
-   "display": "+0.5%, 2wk",
+   "display": "+0.6%, 2wk",
    "delta": "+0.5%, 1wk",
    "detail": "These loans pay a floating interest rate, so their price moves on worry about the companies rather than on interest-rate swings \u2014 a cleaner read on company health than bonds give you. Moving in step with junk bonds (+1.0 points over two weeks).",
    "asof": "2026-12-03",
-   "value": 0.005163752170593394,
+   "value": 0.0056544462045664545,
    "subscores": {}
   },
   {
@@ -145,11 +145,11 @@
    "group": "Volatility",
    "weight": 0.16,
    "status": 0,
-   "display": "0.95",
-   "delta": "-0.13, 1wk",
+   "display": "0.90",
+   "delta": "-0.18, 1wk",
    "detail": "Investors normally expect more turbulence three months out than today, which keeps this below 1.00. Above 1.00 the market is pricing the trouble as happening now \u2014 a confirmation that something is already underway, worth days of warning at most rather than weeks.",
    "asof": "2026-12-03",
-   "value": 0.9488151704179815,
+   "value": 0.895308600531684,
    "subscores": {}
   },
   {
@@ -159,14 +159,14 @@
    "weight": 0.0,
    "status": 2,
    "display": "153",
-   "delta": "VVIX 91 \u00b7 +14, 1wk",
-   "detail": "How pricey insurance against a big fall is compared with ordinary options: 153, where 145 or more counts as expensive. VVIX 91 measures how pricey it is for that insurance to pay off explosively rather than merely well (expensive above 110). Protection is pricey \u2014 you would be paying up for exactly the outcome you want to insure against. This can read expensive in a perfectly calm market: it is about the price of insurance, not the odds of a crash, which is why it is not part of the score.",
+   "delta": "VVIX 88 \u00b7 +14, 1wk",
+   "detail": "How pricey insurance against a big fall is compared with ordinary options: 153, where 145 or more counts as expensive. VVIX 88 measures how pricey it is for that insurance to pay off explosively rather than merely well (expensive above 110). Protection is pricey \u2014 you would be paying up for exactly the outcome you want to insure against. This can read expensive in a perfectly calm market: it is about the price of insurance, not the odds of a crash, which is why it is not part of the score.",
    "asof": "2026-12-02",
    "value": 152.8,
    "subscores": {
     "skew": 2,
     "vvix": 0,
-    "vvix_level": 90.94999694824219
+    "vvix_level": 87.98999786376953
    }
   },
   {
@@ -175,15 +175,15 @@
    "group": "Hedge pricing",
    "weight": 0.0,
    "status": 1,
-   "display": "-21.6 pts extra",
+   "display": "-21.7 pts extra",
    "delta": "pricier than 68% of the year \u00b7 Nasdaq",
-   "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 26.5, higher than 68% of the past year (expensive above 80%). And shares have actually been moving about 48.0, so you would be paying -21.6 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
+   "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 26.5, higher than 68% of the past year (expensive above 80%). And shares have actually been moving about 48.1, so you would be paying -21.7 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
    "asof": "2026-12-02",
-   "value": -21.550973409934684,
+   "value": -21.65868347723891,
    "subscores": {
     "pctile": 1,
     "premium": 0,
-    "realized": 48.010973409934685,
+    "realized": 48.11868347723891,
     "market": "Nasdaq"
    }
   },
@@ -195,7 +195,7 @@
    "status": -1,
    "display": "n/a",
    "delta": "",
-   "detail": "data unavailable: snapshot is 330h old",
+   "detail": "data unavailable: snapshot is 334h old",
    "asof": "",
    "value": null,
    "subscores": {}
@@ -206,14 +206,14 @@
    "group": "AI sector",
    "weight": 0.12,
    "status": 2,
-   "display": "-22.2% off high",
-   "delta": "+0.8%, 2wk",
-   "detail": "An equal-weight basket of 14 AI-exposed companies, currently 22.2% below its three-month high, having moved +0.8% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
+   "display": "-21.4% off high",
+   "delta": "+1.8%, 2wk",
+   "detail": "An equal-weight basket of 14 AI-exposed companies, currently 21.4% below its three-month high, having moved +1.8% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
    "asof": "2026-12-03",
-   "value": -0.22168793616296223,
+   "value": -0.21410682999161823,
    "subscores": {
-    "drawdown": -0.22168793616296223,
-    "mom10": 0.008281711524679158
+    "drawdown": -0.21410682999161823,
+    "mom10": 0.01810282449575218
    }
   },
   {
@@ -222,7 +222,7 @@
    "group": "AI sector",
    "weight": 0.1,
    "status": 0,
-   "display": "CoreWeave +10% \u00b7 Oracle -7%, 2wk",
+   "display": "CoreWeave +16% \u00b7 Oracle -5%, 2wk",
    "delta": "swings \u00d71.7 / \u00d71.3 vs normal",
    "detail": "CoreWeave and Oracle stand for the debt-funded end of the AI buildout. What their own lenders charge them is not published for free, so we watch for sharp share-price falls, or a sudden jump in how much the shares swing day to day, as the stand-in.",
    "asof": "2026-12-03",
@@ -235,11 +235,11 @@
    "group": "Backdrop",
    "weight": 0.08,
    "status": 2,
-   "display": "avg stock +2.2%, 1mo",
+   "display": "avg stock +2.1%, 1mo",
    "delta": "14% above 50-day avg",
-   "detail": "When gains narrow to a handful of giant companies the market gets fragile. Two checks: the average US stock against the big-company index (+2.2% over the past month), and how much of the AI basket is still above its 50-day average (14%). A slow background signal, so it carries little weight.",
+   "detail": "When gains narrow to a handful of giant companies the market gets fragile. Two checks: the average US stock against the big-company index (+2.1% over the past month), and how much of the AI basket is still above its 50-day average (14%). A slow background signal, so it carries little weight.",
    "asof": "2026-12-03",
-   "value": 0.02222302957437261,
+   "value": 0.021005069274866228,
    "subscores": {}
   },
   {
@@ -256,7 +256,7 @@
    "subscores": {}
   }
  ],
- "qqq_close": 667.49,
+ "qqq_close": 671.69,
  "hedge": {
   "underlying": "QQQ",
   "spot": 646.74,
@@ -777,7 +777,7 @@
  },
  "data_issues": [
   "QQQ option chain: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/QQQ.json",
-  "Cost of Nasdaq crash insurance: snapshot is 330h old"
+  "Cost of Nasdaq crash insurance: snapshot is 334h old"
  ],
  "disclaimer": "Not financial advice. No indicator reliably times crashes; this composite raises the odds of a short heads-up, nothing more."
 }
