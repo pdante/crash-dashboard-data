@@ -395,3 +395,4 @@ generated_at,composite,tier,schema,regime,posture,lit,qqq
 2026-12-04T19:53:27+00:00,32.5,AMBER,2,funding,spread-or-collar,ccc_oas=2;sofr_iorb=1;ai_basket=2;periphery=1;breadth=2,657.01
 2026-12-04T20:54:29+00:00,39.2,AMBER,2,funding,spread-or-collar,ccc_oas=2;sofr_iorb=1;vix_ts=1;ai_basket=2;periphery=1;breadth=2,654.99
 2026-12-04T23:23:53+00:00,39.2,AMBER,2,funding,spread-or-collar,ccc_oas=2;sofr_iorb=1;vix_ts=1;ai_basket=2;periphery=1;breadth=2,654.41
+2026-12-05T02:57:39+00:00,39.2,AMBER,2,funding,spread-or-collar,ccc_oas=2;sofr_iorb=1;vix_ts=1;ai_basket=2;periphery=1;breadth=2,654.41

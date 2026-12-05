@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "generated_at": "2026-12-04T23:23:53+00:00",
- "run_label": "post-close",
+ "generated_at": "2026-12-05T02:57:39+00:00",
+ "run_label": "pre-open",
  "composite": 39.2,
  "base_composite": 39.2,
  "tier": "AMBER",
@@ -149,7 +149,7 @@
    "delta": "-0.04, 1wk",
    "detail": "Investors normally expect more turbulence three months out than today, which keeps this below 1.00. Above 1.00 the market is pricing the trouble as happening now \u2014 a confirmation that something is already underway, worth days of warning at most rather than weeks.",
    "asof": "2026-12-04",
-   "value": 0.9614019554700065,
+   "value": 0.961401952085182,
    "subscores": {}
   },
   {
@@ -162,7 +162,7 @@
    "delta": "VVIX 101 \u00b7 +6, 1wk",
    "detail": "How pricey insurance against a big fall is compared with ordinary options: 152, where 145 or more counts as expensive. VVIX 101 measures how pricey it is for that insurance to pay off explosively rather than merely well (expensive above 110). Protection is pricey \u2014 you would be paying up for exactly the outcome you want to insure against. This can read expensive in a perfectly calm market: it is about the price of insurance, not the odds of a crash, which is why it is not part of the score.",
    "asof": "2026-12-04",
-   "value": 152.22999572753906,
+   "value": 152.23,
    "subscores": {
     "skew": 2,
     "vvix": 1,
@@ -195,7 +195,7 @@
    "status": -1,
    "display": "n/a",
    "delta": "",
-   "detail": "data unavailable: snapshot is 363h old",
+   "detail": "data unavailable: snapshot is 366h old",
    "asof": "",
    "value": null,
    "subscores": {}
@@ -210,10 +210,10 @@
    "delta": "-0.6%, 2wk",
    "detail": "An equal-weight basket of 14 AI-exposed companies, currently 26.0% below its three-month high, having moved -0.6% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
    "asof": "2026-12-04",
-   "value": -0.25995397843016155,
+   "value": -0.25995397843016177,
    "subscores": {
-    "drawdown": -0.25995397843016155,
-    "mom10": -0.006370874890526124
+    "drawdown": -0.25995397843016177,
+    "mom10": -0.006370874890526013
    }
   },
   {
@@ -777,7 +777,7 @@
  },
  "data_issues": [
   "QQQ option chain: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/QQQ.json",
-  "Cost of Nasdaq crash insurance: snapshot is 363h old"
+  "Cost of Nasdaq crash insurance: snapshot is 366h old"
  ],
  "disclaimer": "Not financial advice. No indicator reliably times crashes; this composite raises the odds of a short heads-up, nothing more."
 }
