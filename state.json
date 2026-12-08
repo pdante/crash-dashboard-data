@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-08T22:37:13+00:00",
+ "generated_at": "2026-12-08T23:35:24+00:00",
  "run_label": "post-close",
  "composite": 40.0,
  "base_composite": 40.0,
@@ -149,7 +149,7 @@
    "delta": "+0.04, 1wk",
    "detail": "Investors normally expect more turbulence three months out than today, which keeps this below 1.00. Above 1.00 the market is pricing the trouble as happening now \u2014 a confirmation that something is already underway, worth days of warning at most rather than weeks.",
    "asof": "2026-12-08",
-   "value": 0.9566170120789833,
+   "value": 0.9566169992859797,
    "subscores": {}
   },
   {
@@ -166,7 +166,7 @@
    "subscores": {
     "skew": 2,
     "vvix": 1,
-    "vvix_level": 100.77999877929688
+    "vvix_level": 100.78
    }
   },
   {
@@ -175,11 +175,11 @@
    "group": "Hedge pricing",
    "weight": 0.0,
    "status": 2,
-   "display": "-8.7 pts extra",
-   "delta": "pricier than 94% of the year \u00b7 Nasdaq",
-   "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 32.4, higher than 94% of the past year (expensive above 80%). And shares have actually been moving about 41.2, so you would be paying -8.7 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
-   "asof": "2026-12-07",
-   "value": -8.72114417702501,
+   "display": "-10.7 pts extra",
+   "delta": "pricier than 91% of the year \u00b7 Nasdaq",
+   "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 30.5, higher than 91% of the past year (expensive above 80%). And shares have actually been moving about 41.2, so you would be paying -10.7 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
+   "asof": "2026-12-08",
+   "value": -10.661144177025008,
    "subscores": {
     "pctile": 2,
     "premium": 0,
@@ -195,7 +195,7 @@
    "status": -1,
    "display": "n/a",
    "delta": "",
-   "detail": "data unavailable: snapshot is 458h old",
+   "detail": "data unavailable: snapshot is 459h old",
    "asof": "",
    "value": null,
    "subscores": {}
@@ -210,10 +210,10 @@
    "delta": "-5.3%, 2wk",
    "detail": "An equal-weight basket of 14 AI-exposed companies, currently 28.3% below its three-month high, having moved -5.3% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
    "asof": "2026-12-08",
-   "value": -0.2827221701384953,
+   "value": -0.2827221701384959,
    "subscores": {
-    "drawdown": -0.2827221701384953,
-    "mom10": -0.05278032122848886
+    "drawdown": -0.2827221701384959,
+    "mom10": -0.05278032122848897
    }
   },
   {
@@ -777,7 +777,7 @@
  },
  "data_issues": [
   "QQQ option chain: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/QQQ.json",
-  "Cost of Nasdaq crash insurance: snapshot is 458h old"
+  "Cost of Nasdaq crash insurance: snapshot is 459h old"
  ],
  "disclaimer": "Not financial advice. No indicator reliably times crashes; this composite raises the odds of a short heads-up, nothing more."
 }
