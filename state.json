@@ -1,20 +1,21 @@
 {
  "schema": 2,
- "generated_at": "2026-12-10T01:43:20+00:00",
+ "generated_at": "2026-12-10T03:10:49+00:00",
  "run_label": "pre-open",
- "composite": 33.3,
- "base_composite": 33.3,
- "tier": "AMBER",
+ "composite": 29.2,
+ "base_composite": 29.2,
+ "tier": "GREEN",
  "regime": "credit-tail",
- "posture": "spread-or-collar",
- "posture_label": "Protection is dear \u2014 spreads or collars rather than outright",
- "posture_reason": "only one corner of credit is strained; lenders broadly are calm, yet AMBER alone has historically doubled the odds of a 10% fall and protection is expensive \u2014 structures that sell the rich vol fit better than outright puts",
+ "posture": "hold",
+ "posture_label": "No action implied",
+ "posture_reason": "nothing to protect against yet (protection is expensive)",
  "price_level": 2,
  "override": null,
  "reasons": [
-  "Red: Weakest-borrower risk premium, AI stocks vs their recent highs, Most fragile AI companies, Breadth of the market",
+  "Red: Weakest-borrower risk premium, AI stocks vs their recent highs, Breadth of the market",
+  "Amber: Most fragile AI companies",
   "Regime: credit-tail \u2014 one corner of the credit market is strained (the weakest borrowers, or a single fund or asset class) while lenders broadly stay calm \u2014 watch, not yet the serious kind",
-  "Protection posture: Protection is dear \u2014 spreads or collars rather than outright \u2014 only one corner of credit is strained; lenders broadly are calm, yet AMBER alone has historically doubled the odds of a 10% fall and protection is expensive \u2014 structures that sell the rich vol fit better than outright puts. (Your own rules, applied mechanically \u2014 not advice.)",
+  "Protection posture: No action implied \u2014 nothing to protect against yet (protection is expensive). (Your own rules, applied mechanically \u2014 not advice.)",
   "Cost of protection (not part of the score): Cost of crash insurance \u2014 middling, Cost of insurance overall \u2014 expensive",
   "Note: 1 of 16 signals had no data \u2014 the score is worked out from the rest."
  ],
@@ -75,11 +76,11 @@
    "group": "Credit & funding",
    "weight": 0.12,
    "status": 0,
-   "display": "+0.4%, 2wk",
-   "delta": "-0.4%, 1wk",
+   "display": "+0.5%, 2wk",
+   "delta": "-0.9%, 1wk",
    "detail": "Are investors dumping risky bonds and buying safe government ones? This is priced continuously through the trading day, so it moves before the official spread figures, which arrive a day late. A fall of 1.5% or more over two weeks is the warning.",
-   "asof": "2026-12-08",
-   "value": 0.004388081512592956,
+   "asof": "2026-12-09",
+   "value": 0.004811984051213081,
    "subscores": {}
   },
   {
@@ -88,11 +89,11 @@
    "group": "Credit & funding",
    "weight": 0.06,
    "status": 0,
-   "display": "+0.2%, 2wk",
-   "delta": "+0.1%, 1wk",
-   "detail": "These loans pay a floating interest rate, so their price moves on worry about the companies rather than on interest-rate swings \u2014 a cleaner read on company health than bonds give you. Moving in step with junk bonds (+0.6 points over two weeks).",
-   "asof": "2026-12-08",
-   "value": 0.002444950376293331,
+   "display": "+0.4%, 2wk",
+   "delta": "+0.0%, 1wk",
+   "detail": "These loans pay a floating interest rate, so their price moves on worry about the companies rather than on interest-rate swings \u2014 a cleaner read on company health than bonds give you. Moving in step with junk bonds (-0.0 points over two weeks).",
+   "asof": "2026-12-09",
+   "value": 0.0039158062903106305,
    "subscores": {}
   },
   {
@@ -148,7 +149,7 @@
    "delta": "+0.04, 1wk",
    "detail": "Investors normally expect more turbulence three months out than today, which keeps this below 1.00. Above 1.00 the market is pricing the trouble as happening now \u2014 a confirmation that something is already underway, worth days of warning at most rather than weeks.",
    "asof": "2026-12-09",
-   "value": 0.9388586749201236,
+   "value": 0.9388586956521741,
    "subscores": {}
   },
   {
@@ -161,7 +162,7 @@
    "delta": "VVIX 99 \u00b7 -16, 1wk",
    "detail": "How pricey insurance against a big fall is compared with ordinary options: 137, where 145 or more counts as expensive. VVIX 99 measures how pricey it is for that insurance to pay off explosively rather than merely well (expensive above 110). Protection is middling in price. This can read expensive in a perfectly calm market: it is about the price of insurance, not the odds of a crash, which is why it is not part of the score.",
    "asof": "2026-12-09",
-   "value": 137.02000427246094,
+   "value": 137.02,
    "subscores": {
     "skew": 1,
     "vvix": 1,
@@ -178,11 +179,11 @@
    "delta": "pricier than 85% of the year \u00b7 Nasdaq",
    "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 28.9, higher than 85% of the past year (expensive above 80%). And shares have actually been moving about 41.2, so you would be paying -12.3 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
    "asof": "2026-12-09",
-   "value": -12.291144177025007,
+   "value": -12.343188838572868,
    "subscores": {
     "pctile": 2,
     "premium": 0,
-    "realized": 41.16114417702501,
+    "realized": 41.21318883857287,
     "market": "Nasdaq"
    }
   },
@@ -194,7 +195,7 @@
    "status": -1,
    "display": "n/a",
    "delta": "",
-   "detail": "data unavailable: snapshot is 485h old",
+   "detail": "data unavailable: snapshot is 486h old",
    "asof": "",
    "value": null,
    "subscores": {}
@@ -205,14 +206,14 @@
    "group": "AI sector",
    "weight": 0.12,
    "status": 2,
-   "display": "-28.3% off high",
-   "delta": "-5.3%, 2wk",
-   "detail": "An equal-weight basket of 14 AI-exposed companies, currently 28.3% below its three-month high, having moved -5.3% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
-   "asof": "2026-12-08",
-   "value": -0.28272217013849554,
+   "display": "-26.5% off high",
+   "delta": "+2.4%, 2wk",
+   "detail": "An equal-weight basket of 14 AI-exposed companies, currently 26.5% below its three-month high, having moved +2.4% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
+   "asof": "2026-12-09",
+   "value": -0.26542639092234976,
    "subscores": {
-    "drawdown": -0.28272217013849554,
-    "mom10": -0.05278032122848897
+    "drawdown": -0.26542639092234976,
+    "mom10": 0.02402265306300211
    }
   },
   {
@@ -220,11 +221,11 @@
    "label": "Most fragile AI companies",
    "group": "AI sector",
    "weight": 0.1,
-   "status": 2,
-   "display": "CoreWeave -7% \u00b7 Oracle -15%, 2wk",
+   "status": 1,
+   "display": "CoreWeave +10% \u00b7 Oracle -9%, 2wk",
    "delta": "swings \u00d71.8 / \u00d71.4 vs normal",
    "detail": "CoreWeave and Oracle stand for the debt-funded end of the AI buildout. What their own lenders charge them is not published for free, so we watch for sharp share-price falls, or a sudden jump in how much the shares swing day to day, as the stand-in.",
-   "asof": "2026-12-08",
+   "asof": "2026-12-09",
    "value": null,
    "subscores": {}
   },
@@ -234,11 +235,11 @@
    "group": "Backdrop",
    "weight": 0.08,
    "status": 2,
-   "display": "avg stock +2.4%, 1mo",
-   "delta": "14% above 50-day avg",
-   "detail": "When gains narrow to a handful of giant companies the market gets fragile. Two checks: the average US stock against the big-company index (+2.4% over the past month), and how much of the AI basket is still above its 50-day average (14%). A slow background signal, so it carries little weight.",
-   "asof": "2026-12-08",
-   "value": 0.024202160082449575,
+   "display": "avg stock +2.2%, 1mo",
+   "delta": "7% above 50-day avg",
+   "detail": "When gains narrow to a handful of giant companies the market gets fragile. Two checks: the average US stock against the big-company index (+2.2% over the past month), and how much of the AI basket is still above its 50-day average (7%). A slow background signal, so it carries little weight.",
+   "asof": "2026-12-09",
+   "value": 0.02245555538361299,
    "subscores": {}
   },
   {
@@ -255,7 +256,7 @@
    "subscores": {}
   }
  ],
- "qqq_close": 649.73,
+ "qqq_close": 653.69,
  "hedge": {
   "underlying": "QQQ",
   "spot": 646.74,
@@ -341,9 +342,9 @@
      }
     ],
     "scenario_note": "Illustrative $100,000 sleeve held to expiry (~30 days); options settle at intrinsic value; mid prices, no commissions.",
-    "fit": "match",
-    "fit_label": "Matches your posture \u2014 sell the rich vol",
-    "fit_why": "fits an equity dip \u2014 lenders are calm"
+    "fit": "not-now",
+    "fit_label": "Not called for by your rules",
+    "fit_why": "posture is hold (credit-tail, protection is expensive) \u2014 listed so you can see the price"
    },
    {
     "id": "collar_5_10",
@@ -412,9 +413,9 @@
      }
     ],
     "scenario_note": "Illustrative $100,000 sleeve held to expiry (~30 days); options settle at intrinsic value; mid prices, no commissions.",
-    "fit": "match",
-    "fit_label": "Matches your posture \u2014 sell the rich vol",
-    "fit_why": "keeps the first 10% of a rally for a slightly higher net cost"
+    "fit": "not-now",
+    "fit_label": "Not called for by your rules",
+    "fit_why": "posture is hold (credit-tail, protection is expensive) \u2014 listed so you can see the price"
    },
    {
     "id": "collar_5_5",
@@ -483,9 +484,9 @@
      }
     ],
     "scenario_note": "Illustrative $100,000 sleeve held to expiry (~30 days); options settle at intrinsic value; mid prices, no commissions.",
-    "fit": "match",
-    "fit_label": "Matches your posture \u2014 sell the rich vol",
-    "fit_why": "cheapest floor; costs you everything above +5%"
+    "fit": "not-now",
+    "fit_label": "Not called for by your rules",
+    "fit_why": "posture is hold (credit-tail, protection is expensive) \u2014 listed so you can see the price"
    },
    {
     "id": "put_spread_10_25",
@@ -555,9 +556,9 @@
      }
     ],
     "scenario_note": "Illustrative $100,000 sleeve held to expiry (~30 days); options settle at intrinsic value; mid prices, no commissions.",
-    "fit": "secondary",
-    "fit_label": "Second choice",
-    "fit_why": "built for a cascade, but the regime is still unconfirmed"
+    "fit": "not-now",
+    "fit_label": "Not called for by your rules",
+    "fit_why": "posture is hold (credit-tail, protection is expensive) \u2014 listed so you can see the price"
    },
    {
     "id": "put5_3m",
@@ -623,9 +624,9 @@
      }
     ],
     "scenario_note": "Illustrative $100,000 sleeve held to expiry (~92 days); options settle at intrinsic value; mid prices, no commissions.",
-    "fit": "secondary",
-    "fit_label": "Second choice",
-    "fit_why": "cheapest per month of the outright puts if you intend to hold protection anyway"
+    "fit": "not-now",
+    "fit_label": "Not called for by your rules",
+    "fit_why": "posture is hold (credit-tail, protection is expensive) \u2014 listed so you can see the price"
    },
    {
     "id": "put5",
@@ -688,9 +689,9 @@
      }
     ],
     "scenario_note": "Illustrative $100,000 sleeve held to expiry (~30 days); options settle at intrinsic value; mid prices, no commissions.",
-    "fit": "pricey",
-    "fit_label": "Pricey right now",
-    "fit_why": "protection is expensive \u2014 your rules avoid paying peak premium for outright puts"
+    "fit": "not-now",
+    "fit_label": "Not called for by your rules",
+    "fit_why": "posture is hold (credit-tail, protection is expensive) \u2014 listed so you can see the price"
    },
    {
     "id": "put10",
@@ -753,19 +754,19 @@
      }
     ],
     "scenario_note": "Illustrative $100,000 sleeve held to expiry (~30 days); options settle at intrinsic value; mid prices, no commissions.",
-    "fit": "pricey",
-    "fit_label": "Pricey right now",
-    "fit_why": "protection is expensive \u2014 half the price of the 5% put, but still buying vol at the top"
+    "fit": "not-now",
+    "fit_label": "Not called for by your rules",
+    "fit_why": "posture is hold (credit-tail, protection is expensive) \u2014 listed so you can see the price"
    }
   ],
   "quote_note": "Mid of bid/ask, 15-minute delayed; outside market hours these are the closing quotes and real fills will differ.",
   "scanned_at": "2026-11-19T20:41:27+00:00",
   "source": "CBOE delayed quotes",
   "fit_context": {
-   "posture": "spread-or-collar",
+   "posture": "hold",
    "regime": "credit-tail",
    "price_level": 2,
-   "tier": "AMBER"
+   "tier": "GREEN"
   }
  },
  "paper": null,
@@ -776,7 +777,7 @@
  },
  "data_issues": [
   "QQQ option chain: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/QQQ.json",
-  "Cost of Nasdaq crash insurance: snapshot is 485h old"
+  "Cost of Nasdaq crash insurance: snapshot is 486h old"
  ],
  "disclaimer": "Not financial advice. No indicator reliably times crashes; this composite raises the odds of a short heads-up, nothing more."
 }
