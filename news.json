@@ -1,4 +1,21 @@
 {
-  "scanned_at": "2026-12-10T00:00:00Z",
-  "items": []
+  "scanned_at": "2026-12-11T12:00:00Z",
+  "items": [
+    {
+      "headline": "AI Debt Boom Raises Risk of Financial Contagion, Fitch Warns",
+      "source": "Bloomberg",
+      "url": "https://bloomberg.com/news/articles/2026-12-10/ai-debt-boom-raises-risk-of-financial-contagion-fitch-warns",
+      "date": "2026-12-10",
+      "severity": "low",
+      "note": "Fitch flags off-balance-sheet guarantees and GPU-related financing as obscuring true AI leverage, a rating-agency warning rather than a realized credit event."
+    },
+    {
+      "headline": "Meta data center developer issues $1.49B in debt; Fitch assigns preliminary BB-",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/10/meta-ai-data-center-developer-louisiana-debt",
+      "date": "2026-12-10",
+      "severity": "low",
+      "note": "Even with a Meta guarantee, the Applied Digital subsidiary's bonds got a junk-grade preliminary rating, showing the credit market's discount on data-center project debt."
+    }
+  ]
 }
