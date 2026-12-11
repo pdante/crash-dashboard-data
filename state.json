@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-11T08:08:06+00:00",
+ "generated_at": "2026-12-11T10:58:45+00:00",
  "run_label": "pre-open",
  "composite": 38.3,
  "base_composite": 38.3,
@@ -194,7 +194,7 @@
    "status": -1,
    "display": "n/a",
    "delta": "",
-   "detail": "data unavailable: snapshot is 515h old",
+   "detail": "data unavailable: snapshot is 518h old",
    "asof": "",
    "value": null,
    "subscores": {}
@@ -212,7 +212,7 @@
    "value": -0.2958329910498695,
    "subscores": {
     "drawdown": -0.2958329910498695,
-    "mom10": -0.005034812035276892
+    "mom10": -0.00503481203527667
    }
   },
   {
@@ -793,7 +793,7 @@
  },
  "data_issues": [
   "QQQ option chain: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/QQQ.json",
-  "Cost of Nasdaq crash insurance: snapshot is 515h old"
+  "Cost of Nasdaq crash insurance: snapshot is 518h old"
  ],
  "disclaimer": "Not financial advice. No indicator reliably times crashes; this composite raises the odds of a short heads-up, nothing more."
 }
