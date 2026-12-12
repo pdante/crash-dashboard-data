@@ -413,3 +413,4 @@ generated_at,composite,tier,schema,regime,posture,lit,qqq
 2026-12-11T08:08:06+00:00,38.3,AMBER,2,credit-tail,spread-or-collar,ccc_oas=2;vix_ts=2;ai_basket=2;breadth=2,632.6
 2026-12-11T10:58:45+00:00,38.3,AMBER,2,credit-tail,spread-or-collar,ccc_oas=2;vix_ts=2;ai_basket=2;breadth=2,632.6
 2026-12-12T04:29:40+00:00,35.8,AMBER,2,credit-tail,spread-or-collar,ccc_oas=2;vix_ts=1;ai_basket=2;periphery=1;breadth=2,640.57
+2026-12-12T05:54:24+00:00,35.8,AMBER,2,credit-tail,spread-or-collar,ccc_oas=2;vix_ts=1;ai_basket=2;periphery=1;breadth=2,640.57
