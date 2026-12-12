@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-12T08:18:15+00:00",
+ "generated_at": "2026-12-12T11:17:27+00:00",
  "run_label": "pre-open",
  "composite": 35.8,
  "base_composite": 35.8,
@@ -195,7 +195,7 @@
    "status": -1,
    "display": "n/a",
    "delta": "",
-   "detail": "data unavailable: snapshot is 540h old",
+   "detail": "data unavailable: snapshot is 543h old",
    "asof": "",
    "value": null,
    "subscores": {}
@@ -210,10 +210,10 @@
    "delta": "-2.1%, 2wk",
    "detail": "An equal-weight basket of 14 AI-exposed companies, currently 28.5% below its three-month high, having moved -2.1% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
    "asof": "2026-12-11",
-   "value": -0.2850440258839987,
+   "value": -0.28504402588399946,
    "subscores": {
-    "drawdown": -0.2850440258839987,
-    "mom10": -0.020823688330551704
+    "drawdown": -0.28504402588399946,
+    "mom10": -0.020823688330551815
    }
   },
   {
@@ -777,7 +777,7 @@
  },
  "data_issues": [
   "QQQ option chain: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/QQQ.json",
-  "Cost of Nasdaq crash insurance: snapshot is 540h old"
+  "Cost of Nasdaq crash insurance: snapshot is 543h old"
  ],
  "disclaimer": "Not financial advice. No indicator reliably times crashes; this composite raises the odds of a short heads-up, nothing more."
 }
