@@ -1,4 +1,29 @@
 {
-  "scanned_at": "2026-12-12T12:00:00Z",
-  "items": []
+  "scanned_at": "2026-12-15T12:00:00Z",
+  "items": [
+    {
+      "headline": "Oracle posts record quarterly free-cash-flow burn as backlog slips to $638B; CDS above 400bp",
+      "source": "investinglive",
+      "url": "https://investinglive.com/stocks/oracle-s-ai-cloud-tops-10-billion-a-quarter-but-its-backlog-slips-to-638-billion",
+      "date": "2026-12-14",
+      "severity": "medium",
+      "note": "Deep cash burn with capex guidance unchanged and record-high CDS shows debt-funded AI buildout strain at a key neocloud counterparty (figures vary by source)."
+    },
+    {
+      "headline": "Oracle and CoreWeave default insurance doubles as Nscale halts a $45B Anthropic data center",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/8a808b7de5ad4005",
+      "date": "2026-12-14",
+      "severity": "medium",
+      "note": "A paused gigawatt-scale buildout alongside widening CDS points to an AI financing crunch; secondary source, not independently verified."
+    },
+    {
+      "headline": "CoreWeave five-year CDS blows out to ~1,233bp as AI credit trade cracks",
+      "source": "AI Weekly (citing Bloomberg)",
+      "url": "https://aiweekly.co/alerts/coreweave-five-year-cds-blows-out-to-1233bp-as-ai-credit-trade-cracks-oracle",
+      "date": "2026-12-10",
+      "severity": "low",
+      "note": "Distressed-level spreads imply high market-implied default risk; levels differ by provider and the date is approximate."
+    }
+  ]
 }
