@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-16T05:13:08+00:00",
+ "generated_at": "2026-12-16T05:58:27+00:00",
  "run_label": "pre-open",
  "composite": 35.8,
  "base_composite": 35.8,
@@ -210,10 +210,10 @@
    "delta": "-6.8%, 2wk",
    "detail": "An equal-weight basket of 14 AI-exposed companies, currently 29.8% below its three-month high, having moved -6.8% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
    "asof": "2026-12-14",
-   "value": -0.29806845702006013,
+   "value": -0.2980684570200599,
    "subscores": {
-    "drawdown": -0.29806845702006013,
-    "mom10": -0.06780223857636147
+    "drawdown": -0.2980684570200599,
+    "mom10": -0.06780223857636136
    }
   },
   {
