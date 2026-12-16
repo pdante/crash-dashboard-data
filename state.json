@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-16T21:07:35+00:00",
+ "generated_at": "2026-12-16T23:09:14+00:00",
  "run_label": "post-close",
  "composite": 43.3,
  "base_composite": 43.3,
@@ -80,7 +80,7 @@
    "delta": "-0.9%, 1wk",
    "detail": "Are investors dumping risky bonds and buying safe government ones? This is priced continuously through the trading day, so it moves before the official spread figures, which arrive a day late. A fall of 1.5% or more over two weeks is the warning.",
    "asof": "2026-12-16",
-   "value": -0.018259018575060182,
+   "value": -0.018260298425629262,
    "subscores": {}
   },
   {
@@ -89,11 +89,11 @@
    "group": "Credit & funding",
    "weight": 0.06,
    "status": 0,
-   "display": "+0.1%, 2wk",
+   "display": "+0.2%, 2wk",
    "delta": "+0.1%, 1wk",
-   "detail": "These loans pay a floating interest rate, so their price moves on worry about the companies rather than on interest-rate swings \u2014 a cleaner read on company health than bonds give you. Moving in step with junk bonds (+0.4 points over two weeks).",
+   "detail": "These loans pay a floating interest rate, so their price moves on worry about the companies rather than on interest-rate swings \u2014 a cleaner read on company health than bonds give you. Moving in step with junk bonds (+0.5 points over two weeks).",
    "asof": "2026-12-16",
-   "value": 0.0012194935868425905,
+   "value": 0.001951264172065592,
    "subscores": {}
   },
   {
@@ -149,7 +149,7 @@
    "delta": "+0.03, 1wk",
    "detail": "Investors normally expect more turbulence three months out than today, which keeps this below 1.00. Above 1.00 the market is pricing the trouble as happening now \u2014 a confirmation that something is already underway, worth days of warning at most rather than weeks.",
    "asof": "2026-12-16",
-   "value": 0.9666666875977908,
+   "value": 0.9698082602106761,
    "subscores": {}
   },
   {
@@ -158,15 +158,15 @@
    "group": "Hedge pricing",
    "weight": 0.0,
    "status": 1,
-   "display": "136",
-   "delta": "VVIX 100 \u00b7 -10, 1wk",
-   "detail": "How pricey insurance against a big fall is compared with ordinary options: 136, where 145 or more counts as expensive. VVIX 100 measures how pricey it is for that insurance to pay off explosively rather than merely well (expensive above 110). Protection is middling in price. This can read expensive in a perfectly calm market: it is about the price of insurance, not the odds of a crash, which is why it is not part of the score.",
-   "asof": "2026-12-15",
-   "value": 135.63,
+   "display": "140",
+   "delta": "VVIX 100 \u00b7 +3, 1wk",
+   "detail": "How pricey insurance against a big fall is compared with ordinary options: 140, where 145 or more counts as expensive. VVIX 100 measures how pricey it is for that insurance to pay off explosively rather than merely well (expensive above 110). Protection is middling in price. This can read expensive in a perfectly calm market: it is about the price of insurance, not the odds of a crash, which is why it is not part of the score.",
+   "asof": "2026-12-16",
+   "value": 139.52000427246094,
    "subscores": {
     "skew": 1,
     "vvix": 1,
-    "vvix_level": 99.69000244140625
+    "vvix_level": 99.89
    }
   },
   {
@@ -175,11 +175,11 @@
    "group": "Hedge pricing",
    "weight": 0.0,
    "status": 2,
-   "display": "-11.2 pts extra",
-   "delta": "pricier than 90% of the year \u00b7 Nasdaq",
-   "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 30.6, higher than 90% of the past year (expensive above 80%). And shares have actually been moving about 41.9, so you would be paying -11.2 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
+   "display": "-11.4 pts extra",
+   "delta": "pricier than 89% of the year \u00b7 Nasdaq",
+   "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 30.5, higher than 89% of the past year (expensive above 80%). And shares have actually been moving about 41.9, so you would be paying -11.4 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
    "asof": "2026-12-16",
-   "value": -11.207001484811236,
+   "value": -11.35700110334151,
    "subscores": {
     "pctile": 2,
     "premium": 0,
@@ -195,7 +195,7 @@
    "status": -1,
    "display": "n/a",
    "delta": "",
-   "detail": "data unavailable: snapshot is 648h old",
+   "detail": "data unavailable: snapshot is 650h old",
    "asof": "",
    "value": null,
    "subscores": {}
@@ -210,10 +210,10 @@
    "delta": "-4.3%, 2wk",
    "detail": "An equal-weight basket of 14 AI-exposed companies, currently 25.9% below its three-month high, having moved -4.3% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
    "asof": "2026-12-16",
-   "value": -0.2590442148092227,
+   "value": -0.25895781365397863,
    "subscores": {
-    "drawdown": -0.2590442148092227,
-    "mom10": -0.04326680818384743
+    "drawdown": -0.25895781365397863,
+    "mom10": -0.04315524571995255
    }
   },
   {
@@ -239,7 +239,7 @@
    "delta": "21% above 50-day avg",
    "detail": "When gains narrow to a handful of giant companies the market gets fragile. Two checks: the average US stock against the big-company index (+1.9% over the past month), and how much of the AI basket is still above its 50-day average (21%). A slow background signal, so it carries little weight.",
    "asof": "2026-12-16",
-   "value": 0.018994602555774787,
+   "value": 0.01897015472890029,
    "subscores": {}
   },
   {
@@ -248,11 +248,11 @@
    "group": "Backdrop",
    "weight": 0.04,
    "status": 0,
-   "display": "+0.45%",
-   "delta": "-0.19, 1wk",
+   "display": "+0.51%",
+   "delta": "-0.03, 1wk",
    "detail": "Long-term government borrowing costs minus short-term. When it goes negative \u2014 short-term paying more than long \u2014 a downturn has often followed, but 6 to 18 months later, which is no use for timing. Capped so it can never trigger a red on its own.",
-   "asof": "2026-12-15",
-   "value": 0.45,
+   "asof": "2026-12-16",
+   "value": 0.51,
    "subscores": {}
   }
  ],
@@ -777,7 +777,7 @@
  },
  "data_issues": [
   "QQQ option chain: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/QQQ.json",
-  "Cost of Nasdaq crash insurance: snapshot is 648h old"
+  "Cost of Nasdaq crash insurance: snapshot is 650h old"
  ],
  "disclaimer": "Not financial advice. No indicator reliably times crashes; this composite raises the odds of a short heads-up, nothing more."
 }
