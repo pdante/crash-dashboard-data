@@ -429,3 +429,4 @@ generated_at,composite,tier,schema,regime,posture,lit,qqq
 2026-12-16T23:09:14+00:00,43.3,AMBER,2,credit-led,spread-or-collar,hy_oas=1;ccc_oas=2;hyg_ief=1;vix_ts=1;ai_basket=2;breadth=2,638.94
 2026-12-17T01:50:53+00:00,47.5,AMBER,2,credit-led,spread-or-collar,hy_oas=1;ccc_oas=2;hyg_ief=1;vix_ts=1;ai_basket=2;periphery=1;breadth=2,626.53
 2026-12-17T17:20:07+00:00,21.7,GREEN,2,credit-tail,hold,ccc_oas=2;ai_basket=2;breadth=1,662.63
+2026-12-17T17:56:14+00:00,18.3,GREEN,2,credit-tail,hold,ccc_oas=2;ai_basket=2,664.26
