@@ -1,29 +1,4 @@
 {
-  "scanned_at": "2026-12-17T12:00:00Z",
-  "items": [
-    {
-      "headline": "CoreWeave secures $4.3B investment-grade-rated loan at SOFR+300, about half its junk-bond yield",
-      "source": "247WallSt",
-      "url": "https://247wallst.com/investing/2026/12/15/coreweave-just-borrowed-4-3-billion-at-half-its-junk-bond-rate/",
-      "date": "2026-12-15",
-      "severity": "low",
-      "note": "Asset-level secured financing is clearing cheaply even though CoreWeave's unsecured bonds still trade at distressed levels, so the stress is concentrated in the corporate credit."
-    },
-    {
-      "headline": "CoreWeave CDS prices roughly 60% five-year default odds; unsecured notes trade in the high 70s to mid 80s",
-      "source": "Greenwich Research (via Finimize/Dealroom coverage)",
-      "url": "https://finimize.com/content/coreweaves-debt-jitters-put-the-neocloud-model-under-pressure",
-      "date": "2026-12-11",
-      "severity": "medium",
-      "note": "CDS and bond pricing show a sharp widening in neocloud credit, though the same note found no rent deferral, distress amendment or lender action through Dec 9."
-    },
-    {
-      "headline": "Oracle bonds still trade like junk ahead of Dec 14 earnings; capex and free cash flow in focus",
-      "source": "TIKR",
-      "url": "https://www.tikr.com/blog/oracles-bonds-trade-like-junk-before-its-december-14-report-capex-is-the-number-to-watch",
-      "date": "2026-12-14",
-      "severity": "low",
-      "note": "Oracle is rated BBB-/Baa2 with record-wide CDS and negative free cash flow, and a downgrade to junk would be the largest fallen angel on record. I couldn't confirm the actual earnings results or any rating action."
-    }
-  ]
+  "scanned_at": "2026-12-18T12:00:00Z",
+  "items": []
 }
