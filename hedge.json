@@ -85,7 +85,7 @@
    "scenario_note": "Illustrative $100,000 sleeve held to expiry (~30 days); options settle at intrinsic value; mid prices, no commissions.",
    "fit": "not-now",
    "fit_label": "Not called for by your rules",
-   "fit_why": "posture is hold (credit-tail, protection is middling) \u2014 listed so you can see the price"
+   "fit_why": "posture is hold (credit-tail, protection is expensive) \u2014 listed so you can see the price"
   },
   {
    "id": "collar_5_10",
@@ -156,7 +156,7 @@
    "scenario_note": "Illustrative $100,000 sleeve held to expiry (~30 days); options settle at intrinsic value; mid prices, no commissions.",
    "fit": "not-now",
    "fit_label": "Not called for by your rules",
-   "fit_why": "posture is hold (credit-tail, protection is middling) \u2014 listed so you can see the price"
+   "fit_why": "posture is hold (credit-tail, protection is expensive) \u2014 listed so you can see the price"
   },
   {
    "id": "collar_5_5",
@@ -227,7 +227,7 @@
    "scenario_note": "Illustrative $100,000 sleeve held to expiry (~30 days); options settle at intrinsic value; mid prices, no commissions.",
    "fit": "not-now",
    "fit_label": "Not called for by your rules",
-   "fit_why": "posture is hold (credit-tail, protection is middling) \u2014 listed so you can see the price"
+   "fit_why": "posture is hold (credit-tail, protection is expensive) \u2014 listed so you can see the price"
   },
   {
    "id": "put_spread_10_25",
@@ -299,7 +299,7 @@
    "scenario_note": "Illustrative $100,000 sleeve held to expiry (~30 days); options settle at intrinsic value; mid prices, no commissions.",
    "fit": "not-now",
    "fit_label": "Not called for by your rules",
-   "fit_why": "posture is hold (credit-tail, protection is middling) \u2014 listed so you can see the price"
+   "fit_why": "posture is hold (credit-tail, protection is expensive) \u2014 listed so you can see the price"
   },
   {
    "id": "put5_3m",
@@ -367,7 +367,7 @@
    "scenario_note": "Illustrative $100,000 sleeve held to expiry (~92 days); options settle at intrinsic value; mid prices, no commissions.",
    "fit": "not-now",
    "fit_label": "Not called for by your rules",
-   "fit_why": "posture is hold (credit-tail, protection is middling) \u2014 listed so you can see the price"
+   "fit_why": "posture is hold (credit-tail, protection is expensive) \u2014 listed so you can see the price"
   },
   {
    "id": "put5",
@@ -432,7 +432,7 @@
    "scenario_note": "Illustrative $100,000 sleeve held to expiry (~30 days); options settle at intrinsic value; mid prices, no commissions.",
    "fit": "not-now",
    "fit_label": "Not called for by your rules",
-   "fit_why": "posture is hold (credit-tail, protection is middling) \u2014 listed so you can see the price"
+   "fit_why": "posture is hold (credit-tail, protection is expensive) \u2014 listed so you can see the price"
   },
   {
    "id": "put10",
@@ -497,7 +497,7 @@
    "scenario_note": "Illustrative $100,000 sleeve held to expiry (~30 days); options settle at intrinsic value; mid prices, no commissions.",
    "fit": "not-now",
    "fit_label": "Not called for by your rules",
-   "fit_why": "posture is hold (credit-tail, protection is middling) \u2014 listed so you can see the price"
+   "fit_why": "posture is hold (credit-tail, protection is expensive) \u2014 listed so you can see the price"
   }
  ],
  "quote_note": "Mid of bid/ask, 15-minute delayed; outside market hours these are the closing quotes and real fills will differ.",
@@ -506,7 +506,7 @@
  "fit_context": {
   "posture": "hold",
   "regime": "credit-tail",
-  "price_level": 1,
+  "price_level": 2,
   "tier": "GREEN"
  }
 }
