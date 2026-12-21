@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-21T20:27:32+00:00",
+ "generated_at": "2026-12-21T21:06:01+00:00",
  "run_label": "post-close",
  "composite": 21.7,
  "base_composite": 21.7,
@@ -145,11 +145,11 @@
    "group": "Volatility",
    "weight": 0.16,
    "status": 0,
-   "display": "0.85",
+   "display": "0.86",
    "delta": "-0.13, 1wk",
    "detail": "Investors normally expect more turbulence three months out than today, which keeps this below 1.00. Above 1.00 the market is pricing the trouble as happening now \u2014 a confirmation that something is already underway, worth days of warning at most rather than weeks.",
    "asof": "2026-12-21",
-   "value": 0.8533871878054663,
+   "value": 0.8557064343914244,
    "subscores": {}
   },
   {
@@ -166,7 +166,7 @@
    "subscores": {
     "skew": 2,
     "vvix": 0,
-    "vvix_level": 88.05000305175781
+    "vvix_level": 87.91000366210938
    }
   },
   {
@@ -175,15 +175,15 @@
    "group": "Hedge pricing",
    "weight": 0.0,
    "status": 0,
-   "display": "-15.8 pts extra",
-   "delta": "pricier than 32% of the year \u00b7 Nasdaq",
-   "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 22.6, higher than 32% of the past year (expensive above 80%). And shares have actually been moving about 38.4, so you would be paying -15.8 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
+   "display": "-15.5 pts extra",
+   "delta": "pricier than 34% of the year \u00b7 Nasdaq",
+   "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 22.9, higher than 34% of the past year (expensive above 80%). And shares have actually been moving about 38.4, so you would be paying -15.5 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
    "asof": "2026-12-21",
-   "value": -15.789523568693703,
+   "value": -15.51773990742101,
    "subscores": {
     "pctile": 0,
     "premium": 0,
-    "realized": 38.4095244079271,
+    "realized": 38.36774028889074,
     "market": "Nasdaq"
    }
   },
@@ -206,14 +206,14 @@
    "group": "AI sector",
    "weight": 0.12,
    "status": 2,
-   "display": "-19.3% off high",
-   "delta": "+12.6%, 2wk",
-   "detail": "An equal-weight basket of 14 AI-exposed companies, currently 19.3% below its three-month high, having moved +12.6% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
+   "display": "-19.0% off high",
+   "delta": "+13.1%, 2wk",
+   "detail": "An equal-weight basket of 14 AI-exposed companies, currently 19.0% below its three-month high, having moved +13.1% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
    "asof": "2026-12-21",
-   "value": -0.19335226686679263,
+   "value": -0.18998075383285318,
    "subscores": {
-    "drawdown": -0.19335226686679263,
-    "mom10": 0.12580559388651058
+    "drawdown": -0.18998075383285318,
+    "mom10": 0.13051107817359497
    }
   },
   {
@@ -235,11 +235,11 @@
    "group": "Backdrop",
    "weight": 0.08,
    "status": 1,
-   "display": "avg stock -2.6%, 1mo",
+   "display": "avg stock -2.7%, 1mo",
    "delta": "50% above 50-day avg",
-   "detail": "When gains narrow to a handful of giant companies the market gets fragile. Two checks: the average US stock against the big-company index (-2.6% over the past month), and how much of the AI basket is still above its 50-day average (50%). A slow background signal, so it carries little weight.",
+   "detail": "When gains narrow to a handful of giant companies the market gets fragile. Two checks: the average US stock against the big-company index (-2.7% over the past month), and how much of the AI basket is still above its 50-day average (50%). A slow background signal, so it carries little weight.",
    "asof": "2026-12-21",
-   "value": -0.026208625660268825,
+   "value": -0.026747651844240772,
    "subscores": {}
   },
   {
@@ -256,7 +256,7 @@
    "subscores": {}
   }
  ],
- "qqq_close": 676.72,
+ "qqq_close": 677.99,
  "hedge": {
   "underlying": "QQQ",
   "spot": 646.74,
