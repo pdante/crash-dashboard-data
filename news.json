@@ -1,4 +1,21 @@
 {
-  "scanned_at": "2026-12-18T12:00:00Z",
-  "items": []
+  "scanned_at": "2026-12-21T20:27:21Z",
+  "items": [
+    {
+      "headline": "Lenders push OpenAI toward shorter loan terms; some banks refuse to raise its credit line (FT)",
+      "source": "We Are Savers (citing Financial Times)",
+      "url": "https://wearesavers.com/world/2026/12/21/openai-lender-pushback-credit-limit",
+      "date": "2026-12-21",
+      "severity": "medium",
+      "note": "Banks' reported reluctance to lend OpenAI more, or for longer, bears directly on the funding of a major counterparty behind AI infrastructure debt."
+    },
+    {
+      "headline": "Steve Eisman warns CoreWeave could eventually go bankrupt, citing its leverage",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/21/big-short-investor-steve-eisman-says-coreweave-could-go-bankrupt-and-sketched-a-100-million-bet-against-its-debt-crwv-still-soared-36-last-week/",
+      "date": "2026-12-21",
+      "severity": "low",
+      "note": "This is a bearish opinion on neocloud solvency rather than a credit event; the article puts CoreWeave's debt principal at $47.5B at end-September, with nearly $11B due in 2027."
+    }
+  ]
 }
