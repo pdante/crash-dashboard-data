@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "generated_at": "2026-12-22T02:46:40+00:00",
- "run_label": "pre-open",
- "composite": 21.7,
- "base_composite": 21.7,
+ "generated_at": "2026-12-22T18:15:59+00:00",
+ "run_label": "mid-day",
+ "composite": 25.0,
+ "base_composite": 25.0,
  "tier": "GREEN",
  "regime": "credit-tail",
  "posture": "hold",
@@ -12,8 +12,7 @@
  "price_level": 2,
  "override": null,
  "reasons": [
-  "Red: Weakest-borrower risk premium, AI stocks vs their recent highs",
-  "Amber: Breadth of the market",
+  "Red: Weakest-borrower risk premium, AI stocks vs their recent highs, Breadth of the market",
   "Regime: credit-tail \u2014 one corner of the credit market is strained (the weakest borrowers, or a single fund or asset class) while lenders broadly stay calm \u2014 watch, not yet the serious kind",
   "Protection posture: No action implied \u2014 nothing to protect against yet (protection is expensive). (Your own rules, applied mechanically \u2014 not advice.)",
   "Cost of protection (not part of the score): Cost of crash insurance \u2014 expensive, Cost of insurance overall \u2014 cheap",
@@ -30,11 +29,11 @@
    "group": "Credit & funding",
    "weight": 0.16,
    "status": 0,
-   "display": "3.65%",
-   "delta": "-0.15 pts, 1wk",
-   "detail": "The extra yield lenders demand to lend to risky companies rather than to the government: 3.65%, -0.15 points over the past week. Lenders are getting nervous above 4.5%, or on a jump of more than 0.30 points in a week. A fast jump is the earliest reliable warning signal here.",
-   "asof": "2026-12-18",
-   "value": 3.65,
+   "display": "3.57%",
+   "delta": "-0.28 pts, 1wk",
+   "detail": "The extra yield lenders demand to lend to risky companies rather than to the government: 3.57%, -0.28 points over the past week. Lenders are getting nervous above 4.5%, or on a jump of more than 0.30 points in a week. A fast jump is the earliest reliable warning signal here.",
+   "asof": "2026-12-21",
+   "value": 3.57,
    "subscores": {
     "level": 0,
     "chg5": 0
@@ -46,15 +45,15 @@
    "group": "Credit & funding",
    "weight": 0.08,
    "status": 0,
-   "display": "0.97%",
-   "delta": "-0.02 pts, 1wk",
-   "detail": "The same measure for financially solid companies: 0.97%. It barely budges in normal times, so any real move means the worry has spread beyond the risky end of the market. Nervous above 1.3%. Both ends calm (risky borrowing costs 3.8\u00d7 the solid kind, which is normal).",
-   "asof": "2026-12-18",
-   "value": 0.97,
+   "display": "0.96%",
+   "delta": "-0.05 pts, 1wk",
+   "detail": "The same measure for financially solid companies: 0.96%. It barely budges in normal times, so any real move means the worry has spread beyond the risky end of the market. Nervous above 1.3%. Both ends calm (risky borrowing costs 3.7\u00d7 the solid kind, which is normal).",
+   "asof": "2026-12-21",
+   "value": 0.96,
    "subscores": {
     "level": 0,
     "chg5": 0,
-    "hy_ig_ratio": 3.7628865979381443
+    "hy_ig_ratio": 3.71875
    }
   },
   {
@@ -63,11 +62,11 @@
    "group": "Credit & funding",
    "weight": 0.1,
    "status": 2,
-   "display": "13.49%",
-   "delta": "-0.31 pts, 1wk",
-   "detail": "The same measure for the shakiest borrowers of all: 13.49%. This is the closest free stand-in for the debt-funded AI buildout, and trouble usually shows up here before anywhere else. Nervous above 10.0%.",
-   "asof": "2026-12-18",
-   "value": 13.49,
+   "display": "13.42%",
+   "delta": "-0.32 pts, 1wk",
+   "detail": "The same measure for the shakiest borrowers of all: 13.42%. This is the closest free stand-in for the debt-funded AI buildout, and trouble usually shows up here before anywhere else. Nervous above 10.0%.",
+   "asof": "2026-12-21",
+   "value": 13.42,
    "subscores": {}
   },
   {
@@ -76,11 +75,11 @@
    "group": "Credit & funding",
    "weight": 0.12,
    "status": 0,
-   "display": "+0.5%, 2wk",
+   "display": "+0.1%, 2wk",
    "delta": "+1.7%, 1wk",
    "detail": "Are investors dumping risky bonds and buying safe government ones? This is priced continuously through the trading day, so it moves before the official spread figures, which arrive a day late. A fall of 1.5% or more over two weeks is the warning.",
-   "asof": "2026-12-21",
-   "value": 0.004628294432730273,
+   "asof": "2026-12-22",
+   "value": 0.000668741030539044,
    "subscores": {}
   },
   {
@@ -89,11 +88,11 @@
    "group": "Credit & funding",
    "weight": 0.06,
    "status": 0,
-   "display": "+0.4%, 2wk",
+   "display": "+0.3%, 2wk",
    "delta": "+0.3%, 1wk",
-   "detail": "These loans pay a floating interest rate, so their price moves on worry about the companies rather than on interest-rate swings \u2014 a cleaner read on company health than bonds give you. Moving in step with junk bonds (-0.2 points over two weeks).",
-   "asof": "2026-12-21",
-   "value": 0.003907224005780474,
+   "detail": "These loans pay a floating interest rate, so their price moves on worry about the companies rather than on interest-rate swings \u2014 a cleaner read on company health than bonds give you. Moving in step with junk bonds (-0.1 points over two weeks).",
+   "asof": "2026-12-22",
+   "value": 0.0029268594902487344,
    "subscores": {}
   },
   {
@@ -102,11 +101,11 @@
    "group": "Credit & funding",
    "weight": 0.08,
    "status": 0,
-   "display": "+3bp",
+   "display": "+2bp",
    "delta": "3-day avg",
-   "detail": "What banks pay to borrow cash overnight, against what the Fed pays them to leave it parked. Normally near zero or a little below; currently +3 basis points (a basis point is one hundredth of a percentage point). Staying above +8 means cash is getting scarce in the banking system.",
-   "asof": "2026-12-18",
-   "value": 2.6666666666666097,
+   "detail": "What banks pay to borrow cash overnight, against what the Fed pays them to leave it parked. Normally near zero or a little below; currently +2 basis points (a basis point is one hundredth of a percentage point). Staying above +8 means cash is getting scarce in the banking system.",
+   "asof": "2026-12-21",
+   "value": 2.3333333333332837,
    "subscores": {}
   },
   {
@@ -118,7 +117,7 @@
    "display": "12bp spread",
    "delta": "Fed window $0.0bn",
    "detail": "Two checks that tell a real cash shortage from the routine month-end and quarter-end noise. First, the gap between what the most desperate borrowers pay and what a typical one pays: 12 basis points, where 30 or more is unusual. Second, the Fed's standing emergency lending window \u2014 banks have barely touched it over the last three days, which is what calm looks like. Ordinary calendar spikes show neither, which is why both have to agree before this counts as stress.",
-   "asof": "2026-12-18",
+   "asof": "2026-12-21",
    "value": 12.00000000000001,
    "subscores": {
     "tail": 0,
@@ -145,11 +144,11 @@
    "group": "Volatility",
    "weight": 0.16,
    "status": 0,
-   "display": "0.85",
-   "delta": "-0.13, 1wk",
+   "display": "0.87",
+   "delta": "-0.12, 1wk",
    "detail": "Investors normally expect more turbulence three months out than today, which keeps this below 1.00. Above 1.00 the market is pricing the trouble as happening now \u2014 a confirmation that something is already underway, worth days of warning at most rather than weeks.",
-   "asof": "2026-12-21",
-   "value": 0.8547008547008547,
+   "asof": "2026-12-22",
+   "value": 0.8671913048169232,
    "subscores": {}
   },
   {
@@ -159,14 +158,14 @@
    "weight": 0.0,
    "status": 2,
    "display": "151",
-   "delta": "VVIX 87 \u00b7 +7, 1wk",
-   "detail": "How pricey insurance against a big fall is compared with ordinary options: 151, where 145 or more counts as expensive. VVIX 87 measures how pricey it is for that insurance to pay off explosively rather than merely well (expensive above 110). Protection is pricey \u2014 you would be paying up for exactly the outcome you want to insure against. This can read expensive in a perfectly calm market: it is about the price of insurance, not the odds of a crash, which is why it is not part of the score.",
+   "delta": "VVIX 89 \u00b7 +7, 1wk",
+   "detail": "How pricey insurance against a big fall is compared with ordinary options: 151, where 145 or more counts as expensive. VVIX 89 measures how pricey it is for that insurance to pay off explosively rather than merely well (expensive above 110). Protection is pricey \u2014 you would be paying up for exactly the outcome you want to insure against. This can read expensive in a perfectly calm market: it is about the price of insurance, not the odds of a crash, which is why it is not part of the score.",
    "asof": "2026-12-21",
    "value": 150.7,
    "subscores": {
     "skew": 2,
     "vvix": 0,
-    "vvix_level": 87.38
+    "vvix_level": 89.26000213623047
    }
   },
   {
@@ -175,15 +174,15 @@
    "group": "Hedge pricing",
    "weight": 0.0,
    "status": 0,
-   "display": "-15.6 pts extra",
-   "delta": "pricier than 32% of the year \u00b7 Nasdaq",
-   "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 22.7, higher than 32% of the past year (expensive above 80%). And shares have actually been moving about 38.3, so you would be paying -15.6 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
-   "asof": "2026-12-21",
-   "value": -15.639162881022184,
+   "display": "-6.5 pts extra",
+   "delta": "pricier than 51% of the year \u00b7 Nasdaq",
+   "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 24.4, higher than 51% of the past year (expensive above 80%). And shares have actually been moving about 30.8, so you would be paying -6.5 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
+   "asof": "2026-12-22",
+   "value": -6.45805558205511,
    "subscores": {
     "pctile": 0,
     "premium": 0,
-    "realized": 38.33916288102218,
+    "realized": 30.828056421288508,
     "market": "Nasdaq"
    }
   },
@@ -195,7 +194,7 @@
    "status": -1,
    "display": "n/a",
    "delta": "",
-   "detail": "data unavailable: snapshot is 774h old",
+   "detail": "data unavailable: snapshot is 790h old",
    "asof": "",
    "value": null,
    "subscores": {}
@@ -206,14 +205,14 @@
    "group": "AI sector",
    "weight": 0.12,
    "status": 2,
-   "display": "-19.0% off high",
-   "delta": "+13.1%, 2wk",
-   "detail": "An equal-weight basket of 14 AI-exposed companies, currently 19.0% below its three-month high, having moved +13.1% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
-   "asof": "2026-12-21",
-   "value": -0.1897654141802243,
+   "display": "-21.8% off high",
+   "delta": "+9.0%, 2wk",
+   "detail": "An equal-weight basket of 14 AI-exposed companies, currently 21.8% below its three-month high, having moved +9.0% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
+   "asof": "2026-12-22",
+   "value": -0.21840347514652847,
    "subscores": {
-    "drawdown": -0.1897654141802243,
-    "mom10": 0.13081161829007826
+    "drawdown": -0.21840347514652847,
+    "mom10": 0.0896705420285
    }
   },
   {
@@ -222,10 +221,10 @@
    "group": "AI sector",
    "weight": 0.1,
    "status": 0,
-   "display": "CoreWeave +21% \u00b7 Oracle +28%, 2wk",
-   "delta": "swings \u00d71.3 / \u00d71.2 vs normal",
+   "display": "CoreWeave +14% \u00b7 Oracle +20%, 2wk",
+   "delta": "swings \u00d71.0 / \u00d71.0 vs normal",
    "detail": "CoreWeave and Oracle stand for the debt-funded end of the AI buildout. What their own lenders charge them is not published for free, so we watch for sharp share-price falls, or a sudden jump in how much the shares swing day to day, as the stand-in.",
-   "asof": "2026-12-21",
+   "asof": "2026-12-22",
    "value": null,
    "subscores": {}
   },
@@ -234,12 +233,12 @@
    "label": "Breadth of the market",
    "group": "Backdrop",
    "weight": 0.08,
-   "status": 1,
-   "display": "avg stock -2.3%, 1mo",
-   "delta": "50% above 50-day avg",
-   "detail": "When gains narrow to a handful of giant companies the market gets fragile. Two checks: the average US stock against the big-company index (-2.3% over the past month), and how much of the AI basket is still above its 50-day average (50%). A slow background signal, so it carries little weight.",
-   "asof": "2026-12-21",
-   "value": -0.023060195379061676,
+   "status": 2,
+   "display": "avg stock +0.1%, 1mo",
+   "delta": "21% above 50-day avg",
+   "detail": "When gains narrow to a handful of giant companies the market gets fragile. Two checks: the average US stock against the big-company index (+0.1% over the past month), and how much of the AI basket is still above its 50-day average (21%). A slow background signal, so it carries little weight.",
+   "asof": "2026-12-22",
+   "value": 0.0005226427542848189,
    "subscores": {}
   },
   {
@@ -256,7 +255,7 @@
    "subscores": {}
   }
  ],
- "qqq_close": 677.99,
+ "qqq_close": 665.35,
  "hedge": {
   "underlying": "QQQ",
   "spot": 646.74,
@@ -772,15 +771,23 @@
  "paper": null,
  "paper_variants": [],
  "news": {
-  "scanned_at": "2026-12-21T20:27:21Z",
+  "scanned_at": "2026-12-22T18:20:00Z",
   "items": [
    {
-    "headline": "Lenders push OpenAI toward shorter loan terms; some banks refuse to raise its credit line (FT)",
-    "source": "We Are Savers (citing Financial Times)",
-    "url": "https://wearesavers.com/world/2026/12/21/openai-lender-pushback-credit-limit",
+    "headline": "AI-linked debt reaches $658B in 2026 as AI investment-grade bond spreads run near double comparable debt (BofA data)",
+    "source": "IBTimes (citing Bank of America)",
+    "url": "https://mx.ibtimes.com/ai-infrastructure-debt-risks-8267",
+    "date": "2026-12-22",
+    "severity": "low",
+    "note": "BofA tracking through Dec. 17 puts AI investment-grade spreads at about 166bp against 85bp for comparable issues, a sign investors are demanding more to hold AI credit."
+   },
+   {
+    "headline": "Lenders tighten terms on OpenAI's chip-backed loans, shortening tenors to as little as three years (FT)",
+    "source": "Seoul Economic Daily (citing Financial Times)",
+    "url": "https://en.sedaily.com/world/2026/12/21/lenders-tighten-terms-on-openais-chip-backed-loans",
     "date": "2026-12-21",
     "severity": "medium",
-    "note": "Banks' reported reluctance to lend OpenAI more, or for longer, bears directly on the funding of a major counterparty behind AI infrastructure debt."
+    "note": "Tighter terms for a major user of AI compute could limit its capacity expansion and weaken the demand supporting AI infrastructure debt."
    },
    {
     "headline": "Steve Eisman warns CoreWeave could eventually go bankrupt, citing its leverage",
@@ -794,7 +801,7 @@
  },
  "data_issues": [
   "QQQ option chain: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/QQQ.json",
-  "Cost of Nasdaq crash insurance: snapshot is 774h old"
+  "Cost of Nasdaq crash insurance: snapshot is 790h old"
  ],
  "disclaimer": "Not financial advice. No indicator reliably times crashes; this composite raises the odds of a short heads-up, nothing more."
 }
