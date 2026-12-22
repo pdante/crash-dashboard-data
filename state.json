@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-22T19:22:43+00:00",
+ "generated_at": "2026-12-22T21:36:20+00:00",
  "run_label": "post-close",
  "composite": 21.7,
  "base_composite": 21.7,
@@ -76,11 +76,11 @@
    "group": "Credit & funding",
    "weight": 0.12,
    "status": 0,
-   "display": "+0.1%, 2wk",
-   "delta": "+1.7%, 1wk",
+   "display": "+0.2%, 2wk",
+   "delta": "+1.8%, 1wk",
    "detail": "Are investors dumping risky bonds and buying safe government ones? This is priced continuously through the trading day, so it moves before the official spread figures, which arrive a day late. A fall of 1.5% or more over two weeks is the warning.",
    "asof": "2026-12-22",
-   "value": 0.0008974824901317735,
+   "value": 0.0018971163569800886,
    "subscores": {}
   },
   {
@@ -149,7 +149,7 @@
    "delta": "-0.12, 1wk",
    "detail": "Investors normally expect more turbulence three months out than today, which keeps this below 1.00. Above 1.00 the market is pricing the trouble as happening now \u2014 a confirmation that something is already underway, worth days of warning at most rather than weeks.",
    "asof": "2026-12-22",
-   "value": 0.8600597870209674,
+   "value": 0.8618977200597655,
    "subscores": {}
   },
   {
@@ -159,14 +159,14 @@
    "weight": 0.0,
    "status": 2,
    "display": "151",
-   "delta": "VVIX 88 \u00b7 +7, 1wk",
-   "detail": "How pricey insurance against a big fall is compared with ordinary options: 151, where 145 or more counts as expensive. VVIX 88 measures how pricey it is for that insurance to pay off explosively rather than merely well (expensive above 110). Protection is pricey \u2014 you would be paying up for exactly the outcome you want to insure against. This can read expensive in a perfectly calm market: it is about the price of insurance, not the odds of a crash, which is why it is not part of the score.",
+   "delta": "VVIX 87 \u00b7 +7, 1wk",
+   "detail": "How pricey insurance against a big fall is compared with ordinary options: 151, where 145 or more counts as expensive. VVIX 87 measures how pricey it is for that insurance to pay off explosively rather than merely well (expensive above 110). Protection is pricey \u2014 you would be paying up for exactly the outcome you want to insure against. This can read expensive in a perfectly calm market: it is about the price of insurance, not the odds of a crash, which is why it is not part of the score.",
    "asof": "2026-12-21",
    "value": 150.7,
    "subscores": {
     "skew": 2,
     "vvix": 0,
-    "vvix_level": 87.77999877929688
+    "vvix_level": 87.3499984741211
    }
   },
   {
@@ -176,14 +176,14 @@
    "weight": 0.0,
    "status": 0,
    "display": "-6.7 pts extra",
-   "delta": "pricier than 47% of the year \u00b7 Nasdaq",
-   "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 23.9, higher than 47% of the past year (expensive above 80%). And shares have actually been moving about 30.6, so you would be paying -6.7 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
+   "delta": "pricier than 45% of the year \u00b7 Nasdaq",
+   "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 23.7, higher than 45% of the past year (expensive above 80%). And shares have actually been moving about 30.4, so you would be paying -6.7 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
    "asof": "2026-12-22",
-   "value": -6.680499721392195,
+   "value": -6.6833960937862,
    "subscores": {
     "pctile": 0,
     "premium": 0,
-    "realized": 30.550500560625593,
+    "realized": 30.403395407140692,
     "market": "Nasdaq"
    }
   },
@@ -195,7 +195,7 @@
    "status": -1,
    "display": "n/a",
    "delta": "",
-   "detail": "data unavailable: snapshot is 791h old",
+   "detail": "data unavailable: snapshot is 793h old",
    "asof": "",
    "value": null,
    "subscores": {}
@@ -206,14 +206,14 @@
    "group": "AI sector",
    "weight": 0.12,
    "status": 2,
-   "display": "-21.3% off high",
-   "delta": "+9.8%, 2wk",
-   "detail": "An equal-weight basket of 14 AI-exposed companies, currently 21.3% below its three-month high, having moved +9.8% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
+   "display": "-21.1% off high",
+   "delta": "+9.9%, 2wk",
+   "detail": "An equal-weight basket of 14 AI-exposed companies, currently 21.1% below its three-month high, having moved +9.9% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
    "asof": "2026-12-22",
-   "value": -0.2126797999578608,
+   "value": -0.21145656540999536,
    "subscores": {
-    "drawdown": -0.2126797999578608,
-    "mom10": 0.09765026052379411
+    "drawdown": -0.21145656540999536,
+    "mom10": 0.09935564509296224
    }
   },
   {
@@ -222,7 +222,7 @@
    "group": "AI sector",
    "weight": 0.1,
    "status": 0,
-   "display": "CoreWeave +17% \u00b7 Oracle +21%, 2wk",
+   "display": "CoreWeave +16% \u00b7 Oracle +21%, 2wk",
    "delta": "swings \u00d71.0 / \u00d71.0 vs normal",
    "detail": "CoreWeave and Oracle stand for the debt-funded end of the AI buildout. What their own lenders charge them is not published for free, so we watch for sharp share-price falls, or a sudden jump in how much the shares swing day to day, as the stand-in.",
    "asof": "2026-12-22",
@@ -235,11 +235,11 @@
    "group": "Backdrop",
    "weight": 0.08,
    "status": 1,
-   "display": "avg stock -0.1%, 1mo",
-   "delta": "29% above 50-day avg",
-   "detail": "When gains narrow to a handful of giant companies the market gets fragile. Two checks: the average US stock against the big-company index (-0.1% over the past month), and how much of the AI basket is still above its 50-day average (29%). A slow background signal, so it carries little weight.",
+   "display": "avg stock -0.0%, 1mo",
+   "delta": "36% above 50-day avg",
+   "detail": "When gains narrow to a handful of giant companies the market gets fragile. Two checks: the average US stock against the big-company index (-0.0% over the past month), and how much of the AI basket is still above its 50-day average (36%). A slow background signal, so it carries little weight.",
    "asof": "2026-12-22",
-   "value": -0.0005938492147361529,
+   "value": -0.0003743469237367236,
    "subscores": {}
   },
   {
@@ -256,7 +256,7 @@
    "subscores": {}
   }
  ],
- "qqq_close": 667.72,
+ "qqq_close": 669.19,
  "hedge": {
   "underlying": "QQQ",
   "spot": 646.74,
@@ -802,7 +802,7 @@
  },
  "data_issues": [
   "QQQ option chain: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/QQQ.json",
-  "Cost of Nasdaq crash insurance: snapshot is 791h old"
+  "Cost of Nasdaq crash insurance: snapshot is 793h old"
  ],
  "disclaimer": "Not financial advice. No indicator reliably times crashes; this composite raises the odds of a short heads-up, nothing more."
 }
