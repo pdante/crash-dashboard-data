@@ -1,6 +1,14 @@
 {
-  "scanned_at": "2026-12-22T18:20:00Z",
+  "scanned_at": "2026-12-23T18:13:00Z",
   "items": [
+    {
+      "headline": "S&P cuts Nvidia one notch to AA- with a negative outlook, citing control failures and export-compliance risk",
+      "source": "TechTimes",
+      "url": "https://www.techtimes.com/articles/332913/20261223/sp-cuts-nvidia-credit-rating-118b-guarantees-stays-far-below-debt-trigger.htm",
+      "date": "2026-12-22",
+      "severity": "medium",
+      "note": "This is a realized downgrade of a major AI-financing guarantor (up to $118B of partner guarantees), but Nvidia remains well inside investment grade and S&P still regards its business and finances as strong."
+    },
     {
       "headline": "AI-linked debt reaches $658B in 2026 as AI investment-grade bond spreads run near double comparable debt (BofA data)",
       "source": "IBTimes (citing Bank of America)",
