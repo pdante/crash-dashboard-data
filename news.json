@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-23T18:13:00Z",
+  "scanned_at": "2026-12-24T17:56:22Z",
   "items": [
     {
-      "headline": "S&P cuts Nvidia one notch to AA- with a negative outlook, citing control failures and export-compliance risk",
-      "source": "TechTimes",
-      "url": "https://www.techtimes.com/articles/332913/20261223/sp-cuts-nvidia-credit-rating-118b-guarantees-stays-far-below-debt-trigger.htm",
+      "headline": "S&P cuts Nvidia one notch to AA- with a negative outlook over governance, internal-control and export-compliance concerns",
+      "source": "Anadolu Agency",
+      "url": "https://aa.com.tr/en/economy/sp-cuts-nvidia-s-credit-rating-over-governance-concerns-potential-export-control-violations/4167717",
       "date": "2026-12-22",
       "severity": "medium",
-      "note": "This is a realized downgrade of a major AI-financing guarantor (up to $118B of partner guarantees), but Nvidia remains well inside investment grade and S&P still regards its business and finances as strong."
+      "note": "This is a realized downgrade of a key backer of AI infrastructure financing and S&P warns of a further cut, but Nvidia remains well inside investment grade."
     },
     {
       "headline": "AI-linked debt reaches $658B in 2026 as AI investment-grade bond spreads run near double comparable debt (BofA data)",
@@ -16,22 +16,6 @@
       "date": "2026-12-22",
       "severity": "low",
       "note": "BofA tracking through Dec. 17 puts AI investment-grade spreads at about 166bp against 85bp for comparable issues, a sign investors are demanding more to hold AI credit."
-    },
-    {
-      "headline": "Lenders tighten terms on OpenAI's chip-backed loans, shortening tenors to as little as three years (FT)",
-      "source": "Seoul Economic Daily (citing Financial Times)",
-      "url": "https://en.sedaily.com/world/2026/12/21/lenders-tighten-terms-on-openais-chip-backed-loans",
-      "date": "2026-12-21",
-      "severity": "medium",
-      "note": "Tighter terms for a major user of AI compute could limit its capacity expansion and weaken the demand supporting AI infrastructure debt."
-    },
-    {
-      "headline": "Steve Eisman warns CoreWeave could eventually go bankrupt, citing its leverage",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/21/big-short-investor-steve-eisman-says-coreweave-could-go-bankrupt-and-sketched-a-100-million-bet-against-its-debt-crwv-still-soared-36-last-week/",
-      "date": "2026-12-21",
-      "severity": "low",
-      "note": "This is a bearish opinion on neocloud solvency rather than a credit event; the article puts CoreWeave's debt principal at $47.5B at end-September, with nearly $11B due in 2027."
     }
   ]
 }
