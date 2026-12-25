@@ -1,21 +1,13 @@
 {
-  "scanned_at": "2026-12-24T17:56:22Z",
+  "scanned_at": "2026-12-25T17:56:58Z",
   "items": [
     {
-      "headline": "S&P cuts Nvidia one notch to AA- with a negative outlook over governance, internal-control and export-compliance concerns",
-      "source": "Anadolu Agency",
-      "url": "https://aa.com.tr/en/economy/sp-cuts-nvidia-s-credit-rating-over-governance-concerns-potential-export-control-violations/4167717",
-      "date": "2026-12-22",
+      "headline": "SoftBank pauses SB Energy IPO intended to help unlock financing for its Ohio AI data center campus",
+      "source": "Billionaires.Africa (citing Bloomberg)",
+      "url": "https://billionaires.africa/2026/12/25/japanese-billionaire-masayoshi-sons-sb-energy-shelves-ipo-amid-500-billion-ohio-bet",
+      "date": "2026-12-25",
       "severity": "medium",
-      "note": "This is a realized downgrade of a key backer of AI infrastructure financing and S&P warns of a further cut, but Nvidia remains well inside investment grade."
-    },
-    {
-      "headline": "AI-linked debt reaches $658B in 2026 as AI investment-grade bond spreads run near double comparable debt (BofA data)",
-      "source": "IBTimes (citing Bank of America)",
-      "url": "https://mx.ibtimes.com/ai-infrastructure-debt-risks-8267",
-      "date": "2026-12-22",
-      "severity": "low",
-      "note": "BofA tracking through Dec. 17 puts AI investment-grade spreads at about 166bp against 85bp for comparable issues, a sign investors are demanding more to hold AI credit."
+      "note": "A $5-7B raise is on hold for a mostly debt-funded campus whose Nvidia backstop of up to $105B depends on SB Energy arranging financing and completing construction."
     }
   ]
 }
