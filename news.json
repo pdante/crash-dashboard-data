@@ -1,13 +1,13 @@
 {
-  "scanned_at": "2026-12-25T17:56:58Z",
+  "scanned_at": "2026-12-28T21:50:00Z",
   "items": [
     {
-      "headline": "SoftBank pauses SB Energy IPO intended to help unlock financing for its Ohio AI data center campus",
-      "source": "Billionaires.Africa (citing Bloomberg)",
-      "url": "https://billionaires.africa/2026/12/25/japanese-billionaire-masayoshi-sons-sb-energy-shelves-ipo-amid-500-billion-ohio-bet",
-      "date": "2026-12-25",
+      "headline": "Cost to insure Oracle and SpaceX debt hit records in December, with SoftBank's at its highest since 2009",
+      "source": "Financial Times (via StockAnalysis)",
+      "url": "https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank/",
+      "date": "2026-12-27",
       "severity": "medium",
-      "note": "A $5-7B raise is on hold for a mostly debt-funded campus whose Nvidia backstop of up to $105B depends on SB Energy arranging financing and completing construction."
+      "note": "Five-year CDS topped 4.2% for Oracle and reached about 6% for SoftBank (CoreWeave was above 14% at end-November), showing material widening across AI borrowers even though some levels have since eased slightly."
     }
   ]
 }
