@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "generated_at": "2026-12-28T22:32:40+00:00",
- "run_label": "post-close",
+ "generated_at": "2026-12-29T00:41:47+00:00",
+ "run_label": "pre-open",
  "composite": 18.3,
  "base_composite": 18.3,
  "tier": "GREEN",
@@ -165,7 +165,7 @@
    "subscores": {
     "skew": 2,
     "vvix": 0,
-    "vvix_level": 78.61000061035156
+    "vvix_level": 78.61
    }
   },
   {
@@ -178,7 +178,7 @@
    "delta": "pricier than 15% of the year \u00b7 Nasdaq",
    "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 21.0, higher than 15% of the past year (expensive above 80%). And shares have actually been moving about 28.1, so you would be paying -7.0 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
    "asof": "2026-12-28",
-   "value": -7.042631111493918,
+   "value": -7.0426315692575905,
    "subscores": {
     "pctile": 0,
     "premium": 0,
@@ -194,7 +194,7 @@
    "status": -1,
    "display": "n/a",
    "delta": "",
-   "detail": "data unavailable: snapshot is 938h old",
+   "detail": "data unavailable: snapshot is 940h old",
    "asof": "",
    "value": null,
    "subscores": {}
@@ -212,7 +212,7 @@
    "value": -0.1963830485376742,
    "subscores": {
     "drawdown": -0.1963830485376742,
-    "mom10": 0.12400900153043626
+    "mom10": 0.1240090015304367
    }
   },
   {
@@ -785,7 +785,7 @@
  },
  "data_issues": [
   "QQQ option chain: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/QQQ.json",
-  "Cost of Nasdaq crash insurance: snapshot is 938h old"
+  "Cost of Nasdaq crash insurance: snapshot is 940h old"
  ],
  "disclaimer": "Not financial advice. No indicator reliably times crashes; this composite raises the odds of a short heads-up, nothing more."
 }
