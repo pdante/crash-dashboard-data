@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-29T19:06:29+00:00",
+ "generated_at": "2026-12-29T20:01:07+00:00",
  "run_label": "post-close",
  "composite": 21.7,
  "base_composite": 21.7,
@@ -80,7 +80,7 @@
    "delta": "+0.3%, 1wk",
    "detail": "Are investors dumping risky bonds and buying safe government ones? This is priced continuously through the trading day, so it moves before the official spread figures, which arrive a day late. A fall of 1.5% or more over two weeks is the warning.",
    "asof": "2026-12-29",
-   "value": 0.020355053177791627,
+   "value": 0.02047490276000108,
    "subscores": {}
   },
   {
@@ -146,10 +146,10 @@
    "weight": 0.16,
    "status": 0,
    "display": "0.85",
-   "delta": "-0.00, 1wk",
+   "delta": "-0.01, 1wk",
    "detail": "Investors normally expect more turbulence three months out than today, which keeps this below 1.00. Above 1.00 the market is pricing the trouble as happening now \u2014 a confirmation that something is already underway, worth days of warning at most rather than weeks.",
    "asof": "2026-12-29",
-   "value": 0.853998956742703,
+   "value": 0.8490771052412222,
    "subscores": {}
   },
   {
@@ -166,7 +166,7 @@
    "subscores": {
     "skew": 2,
     "vvix": 0,
-    "vvix_level": 81.12000274658203
+    "vvix_level": 80.7699966430664
    }
   },
   {
@@ -175,15 +175,15 @@
    "group": "Hedge pricing",
    "weight": 0.0,
    "status": 0,
-   "display": "-6.3 pts extra",
-   "delta": "pricier than 21% of the year \u00b7 Nasdaq",
-   "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 21.7, higher than 21% of the past year (expensive above 80%). And shares have actually been moving about 28.0, so you would be paying -6.3 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
+   "display": "-6.5 pts extra",
+   "delta": "pricier than 20% of the year \u00b7 Nasdaq",
+   "detail": "Priced on the Nasdaq. Two ways to check. The turbulence the market expects is running at 21.5, higher than 20% of the past year (expensive above 80%). And shares have actually been moving about 28.0, so you would be paying -6.5 points for turbulence that has not arrived (expensive above 8). This is a rough market-wide guide \u2014 check the price of the specific option before buying. Not part of the score.",
    "asof": "2026-12-29",
-   "value": -6.286518352669773,
+   "value": -6.508055866935688,
    "subscores": {
     "pctile": 0,
     "premium": 0,
-    "realized": 28.0165178949061,
+    "realized": 28.048056782463032,
     "market": "Nasdaq"
    }
   },
@@ -195,7 +195,7 @@
    "status": -1,
    "display": "n/a",
    "delta": "",
-   "detail": "data unavailable: snapshot is 958h old",
+   "detail": "data unavailable: snapshot is 959h old",
    "asof": "",
    "value": null,
    "subscores": {}
@@ -206,14 +206,14 @@
    "group": "AI sector",
    "weight": 0.12,
    "status": 2,
-   "display": "-20.9% off high",
-   "delta": "+12.7%, 2wk",
-   "detail": "An equal-weight basket of 14 AI-exposed companies, currently 20.9% below its three-month high, having moved +12.7% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
+   "display": "-21.0% off high",
+   "delta": "+12.5%, 2wk",
+   "detail": "An equal-weight basket of 14 AI-exposed companies, currently 21.0% below its three-month high, having moved +12.5% over the past two weeks. Equal-weight means a small company counts as much as a giant one, so a single megacap cannot mask the rest.",
    "asof": "2026-12-29",
-   "value": -0.20902690190852558,
+   "value": -0.210244417528623,
    "subscores": {
-    "drawdown": -0.20902690190852558,
-    "mom10": 0.12685219042100027
+    "drawdown": -0.210244417528623,
+    "mom10": 0.12511766854321604
    }
   },
   {
@@ -222,7 +222,7 @@
    "group": "AI sector",
    "weight": 0.1,
    "status": 0,
-   "display": "CoreWeave +43% \u00b7 Oracle +17%, 2wk",
+   "display": "CoreWeave +42% \u00b7 Oracle +17%, 2wk",
    "delta": "swings \u00d70.9 / \u00d70.9 vs normal",
    "detail": "CoreWeave and Oracle stand for the debt-funded end of the AI buildout. What their own lenders charge them is not published for free, so we watch for sharp share-price falls, or a sudden jump in how much the shares swing day to day, as the stand-in.",
    "asof": "2026-12-29",
@@ -239,7 +239,7 @@
    "delta": "29% above 50-day avg",
    "detail": "When gains narrow to a handful of giant companies the market gets fragile. Two checks: the average US stock against the big-company index (-0.6% over the past month), and how much of the AI basket is still above its 50-day average (29%). A slow background signal, so it carries little weight.",
    "asof": "2026-12-29",
-   "value": -0.006122055083218947,
+   "value": -0.005729272303484856,
    "subscores": {}
   },
   {
@@ -256,7 +256,7 @@
    "subscores": {}
   }
  ],
- "qqq_close": 674.55,
+ "qqq_close": 673.98,
  "hedge": {
   "underlying": "QQQ",
   "spot": 646.74,
@@ -786,7 +786,7 @@
  },
  "data_issues": [
   "QQQ option chain: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/QQQ.json",
-  "Cost of Nasdaq crash insurance: snapshot is 958h old"
+  "Cost of Nasdaq crash insurance: snapshot is 959h old"
  ],
  "disclaimer": "Not financial advice. No indicator reliably times crashes; this composite raises the odds of a short heads-up, nothing more."
 }
