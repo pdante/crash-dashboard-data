@@ -469,3 +469,4 @@ generated_at,composite,tier,schema,regime,posture,lit,qqq
 2026-12-30T22:15:44+00:00,21.7,GREEN,2,credit-tail,hold,ccc_oas=2;ai_basket=2;breadth=1,669.63
 2026-12-31T01:48:04+00:00,21.7,GREEN,2,credit-tail,hold,ccc_oas=2;ai_basket=2;breadth=1,674.72
 2026-12-31T19:00:26+00:00,21.7,GREEN,2,credit-tail,hold,ccc_oas=2;ai_basket=2;breadth=1,659.17
+2026-12-31T19:54:18+00:00,24.2,GREEN,2,funding,hold,ccc_oas=2;funding_tail=1;ai_basket=2;breadth=1,660.93
