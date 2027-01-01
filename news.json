@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-31T19:05:00Z",
+  "scanned_at": "2027-01-01T19:01:40Z",
   "items": [
     {
       "headline": "Fed minutes list a reassessment of AI-related investment as a downside risk to activity and employment",
@@ -7,23 +7,15 @@
       "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/",
       "date": "2026-12-31",
       "severity": "low",
-      "note": "The December 8-9 minutes, released December 30, put an AI investment pullback on the Fed's risk list, though only a couple of participants reported firms reconsidering some marginal or speculative projects."
+      "note": "The December 8-9 minutes, released December 30, put an AI investment pullback among the downside risks, though only a couple of participants mentioned reconsideration of some marginal or speculative projects."
     },
     {
-      "headline": "Oracle arranges up to $15.7B in Broadcom financing, reportedly to buy OpenAI's custom chips and lease them back",
+      "headline": "Oracle arranges up to $15.7B in supplier financing, reportedly from Broadcom to buy OpenAI's custom chips",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
       "date": "2026-12-30",
       "severity": "low",
-      "note": "Supplier-financed hardware for a key customer would deepen the circular-financing web and add to Oracle's OpenAI exposure; the lender and chip purpose rest on The Information's reporting, and other reports name Nvidia as the lender."
-    },
-    {
-      "headline": "OpenAI missed internal fourth-quarter targets and burned $13.5B in the latest quarter, FT reports",
-      "source": "24/7 Wall St. (via Yahoo Finance), citing Financial Times",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-fall-4-openai-141209273.html",
-      "date": "2026-12-28",
-      "severity": "medium",
-      "note": "A reported shortfall at a major compute buyer raises counterparty risk for Oracle, CoreWeave and others building capacity to serve it."
+      "note": "Borrowing from a chip supplier for hardware Oracle could lease to OpenAI would deepen circular financing and Oracle's OpenAI exposure; the filings show matching loan terms, but the link between the parties and chips rests on The Information's reporting."
     }
   ]
 }
